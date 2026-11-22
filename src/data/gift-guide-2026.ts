@@ -8,7 +8,8 @@
  *
  * Store links follow the house rule in src/lib/retailer-links.ts: Padel USA
  * (8%) first, then HEAD via Awin (6%), then Amazon (3%). Amazon products have
- * no photo because Amazon only allows its images through its own API.
+ * the brand's own product photo (Hyperice, Therabody), saved in
+ * public/images/gifts, because Amazon only allows its images through its API.
  */
 import { amazonLink, headLink, padelUsaLink } from '@/lib/retailer-links';
 
@@ -39,7 +40,7 @@ export interface GiftItem {
   body: string;
   bestFor: string;
   skipIf?: string;
-  badge?: 'Top pick' | 'Safest bet' | 'Splurge' | 'Best value';
+  badge?: 'Our pick' | 'Safest bet' | 'Splurge' | 'Best value';
   /** Our own review, when we have one */
   reviewHref?: string;
   tags: GiftTag[];
@@ -150,7 +151,7 @@ export const GIFT_SECTIONS: GiftSection[] = [
         body:
           'A medium-hard teardrop at 360 to 375 grams with an 18K carbon face. The teardrop shape makes it a better all-court racket than most pro editions, so it works for an advanced player whether they attack or defend.',
         bestFor: 'Advanced players, him or her',
-        badge: 'Top pick',
+        badge: 'Our pick',
         tags: both(450),
       },
       {
@@ -243,7 +244,7 @@ export const GIFT_SECTIONS: GiftSection[] = [
         body:
           'Babolat’s large RH Pro tour bag with a thermal racket compartment, the kind you see on the bench at every pro event. Big enough for a weekend tournament.',
         bestFor: 'Players who carry more than one racket',
-        badge: 'Top pick',
+        badge: 'Our pick',
         tags: both(165),
       },
       {
@@ -329,7 +330,7 @@ export const GIFT_SECTIONS: GiftSection[] = [
         body:
           'A stable, cushioned shoe for players who move hard. Having every common men’s size in stock matters for a gift: you are not stuck with a half size too small.',
         bestFor: 'Him: players who play three or more times a week',
-        badge: 'Top pick',
+        badge: 'Our pick',
         tags: ['him', tier(170)],
       },
       {
@@ -355,7 +356,7 @@ export const GIFT_SECTIONS: GiftSection[] = [
         body:
           'Wilson’s women’s tour shoe in three colorways (White/Bosphorus, White/Snow and Airy Blue), with nearly every size from 6.5 to 9.5 available.',
         bestFor: 'Her: players who play several times a week',
-        badge: 'Top pick',
+        badge: 'Our pick',
         tags: ['her', tier(170)],
       },
       {
@@ -385,7 +386,7 @@ export const GIFT_SECTIONS: GiftSection[] = [
         store: 'Amazon',
         href: amazonLink('B0B72QBWHC'),
         price: 899,
-        icon: 'compression',
+        image: '/images/gifts/normatec-3-legs.webp',
         verdict: 'The recovery gift players talk about for years.',
         body:
           'Air compression boots that squeeze the legs in waves to help recovery after a long session. This is the full-leg set in standard size, sold and shipped by Amazon.',
@@ -399,7 +400,7 @@ export const GIFT_SECTIONS: GiftSection[] = [
         store: 'Amazon',
         href: amazonLink('B0D4876TX4'),
         price: 1099,
-        icon: 'compression',
+        image: '/images/gifts/normatec-elite.webp',
         verdict: 'The same idea with no hoses and no control box.',
         body: 'The wireless version of the Normatec boots, with the controls built into the boots. Easier to use on the couch or to take on a trip.',
         bestFor: 'The player who travels to tournaments',
@@ -411,7 +412,7 @@ export const GIFT_SECTIONS: GiftSection[] = [
         store: 'Amazon',
         href: amazonLink('B0CG2G7RQY'),
         price: 649.99,
-        icon: 'massager',
+        image: '/images/gifts/theragun-pro-plus.webp',
         verdict: 'The top-end massage gun.',
         body: 'Therabody’s flagship percussion massager, with six recovery modes in one device. Sold and shipped by Amazon.',
         bestFor: 'Players with tight calves, shoulders and forearms',
@@ -423,7 +424,7 @@ export const GIFT_SECTIONS: GiftSection[] = [
         store: 'Amazon',
         href: amazonLink('B0G82HR62V'),
         price: 349,
-        icon: 'massager',
+        image: '/images/gifts/hypervolt-3-pro.webp',
         verdict: 'A heated massage gun with a carry case, for half the Theragun’s price.',
         body: 'Hyperice’s newest Hypervolt, with a heated head. The case makes it easy to keep in the padel bag.',
         bestFor: 'Players who want recovery at the club, not just at home',
@@ -514,7 +515,11 @@ export interface ExperienceGift {
   clubSlug?: string;
   clubName?: string;
   image?: string;
-  badge?: 'Top pick' | 'Splurge' | 'Book soon';
+  /** Who took or published the photo */
+  imageCredit?: string;
+  /** CSS object-position for the crop */
+  imagePosition?: string;
+  badge?: 'Our pick' | 'Splurge' | 'Book soon';
   tags: GiftTag[];
 }
 
@@ -533,6 +538,9 @@ export const EXPERIENCES: ExperienceGift[] = [
     clubSlug: 'ritz-carlton-key-biscayne-padel',
     clubName: 'Ritz-Carlton Key Biscayne Padel',
     badge: 'Splurge',
+    image: '/images/gifts/ritz-key-biscayne-padel-weekend.webp',
+    imageCredit: 'Cliff Drysdale Tennis',
+    imagePosition: 'center 30%',
     tags: ['him', 'her', 'p400'],
   },
   {
@@ -547,6 +555,8 @@ export const EXPERIENCES: ExperienceGift[] = [
     href: 'https://propadelleague.com/tournament/miami-2026/',
     linkLabel: 'See tickets',
     badge: 'Book soon',
+    image: '/images/gifts/ppl-finals-miami.webp',
+    imageCredit: 'Pro Padel League',
     tags: ['him', 'her'],
   },
   {
@@ -561,7 +571,9 @@ export const EXPERIENCES: ExperienceGift[] = [
     linkLabel: 'Gift a session',
     clubSlug: 'moorestown-padel-club',
     clubName: 'Moorestown Padel Club',
-    badge: 'Top pick',
+    badge: 'Our pick',
+    image: '/images/gifts/moorestown-padel-club.webp',
+    imageCredit: 'Moorestown Padel Club',
     tags: ['him', 'her', 'u150', 'm150', 'p400'],
   },
   {
@@ -606,6 +618,8 @@ export const EXPERIENCES: ExperienceGift[] = [
     linkLabel: 'See the offer',
     clubSlug: 'northwood-racquet-fitness',
     clubName: 'Northwood Racquet & Fitness',
+    image: '/images/gifts/northwood-racquet-fitness.webp',
+    imageCredit: 'Northwood Racquet & Fitness',
     tags: ['him', 'her', 'u150', 'm150', 'p400'],
   },
   {
@@ -620,6 +634,8 @@ export const EXPERIENCES: ExperienceGift[] = [
     href: 'https://www.padelfip.com/2026/08/hexagon-world-series-and-international-padel-federation-announce-generali-hexagon-cup-madrid-as-its-inaugural-event-and-2027-season-opener/',
     linkLabel: 'Read the announcement',
     badge: 'Splurge',
+    image: '/images/gifts/hexagon-cup-madrid.webp',
+    imageCredit: 'International Padel Federation',
     tags: ['him', 'her', 'p400'],
   },
 ];

@@ -153,7 +153,7 @@ function GiftCard({ item }: { item: GiftItem }) {
         {item.badge && <Badge>{item.badge}</Badge>}
         {item.image ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={item.image} alt={item.name} loading="lazy" className="h-full w-full object-contain p-6 transition-transform duration-300 group-hover:scale-[1.03]" />
+          <img src={item.image} alt={item.name} loading="lazy" className="absolute inset-0 h-full w-full object-contain p-6 transition-transform duration-300 group-hover:scale-[1.03]" />
         ) : (
           item.icon && <IconTile icon={item.icon} />
         )}
@@ -204,11 +204,12 @@ function ExperienceCard({ exp }: { exp: ExperienceGift }) {
       <div className="relative aspect-[16/9] w-full">
         {exp.image ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={exp.image} alt={exp.clubName ?? exp.title} loading="lazy" className="h-full w-full object-cover" />
+          <img src={exp.image} alt={exp.clubName ?? exp.title} loading="lazy" className="absolute inset-0 h-full w-full object-cover" style={exp.imagePosition ? { objectPosition: exp.imagePosition } : undefined} />
         ) : (
           <CourtArt />
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-court-panel via-transparent" />
+        {exp.imageCredit && <span className="absolute bottom-2 right-3 text-[10px] text-white/60">Photo: {exp.imageCredit}</span>}
       </div>
       {exp.badge && <Badge>{exp.badge}</Badge>}
       <div className="flex flex-1 flex-col p-5">
@@ -242,10 +243,10 @@ function SectionHeader({ kicker, title, intro }: { kicker: string; title: string
 }
 
 const TOP_PICKS: { label: string; id: string; name: string; note: string }[] = [
-  { label: "The racket", id: "nox-genius-18k-alum-2027", name: "NOX Genius 18K Alum 2027", note: "Tapia's new racket, $450" },
-  { label: "The safe racket", id: "wilson-blade-v4", name: "Wilson Blade V4", note: "Fits most club players, $279" },
-  { label: "The experience", id: "moorestown-pro-sessions", name: "A session with a pro", note: "$50 to $800 in NJ" },
-  { label: "The splurge", id: "normatec-3-legs", name: "Normatec 3 boots", note: "Recovery, $899" },
+  { label: "Our racket pick", id: "nox-genius-18k-alum-2027", name: "NOX Genius 18K Alum 2027", note: "Tapia's new racket, $450" },
+  { label: "Our safe racket pick", id: "wilson-blade-v4", name: "Wilson Blade V4", note: "Fits most club players, $279" },
+  { label: "Our experience pick", id: "moorestown-pro-sessions", name: "A session with a pro", note: "$50 to $800 in NJ" },
+  { label: "Our splurge pick", id: "normatec-3-legs", name: "Normatec 3 boots", note: "Recovery, $899" },
 ];
 
 /* -------------------------------------------------------------------------- */
