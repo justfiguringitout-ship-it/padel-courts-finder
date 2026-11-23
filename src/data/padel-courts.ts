@@ -3540,7 +3540,8 @@ export const padelCourts: PadelCourt[] = [
     zipCode: "78501",
     coordinates: { lat: 26.22257, lng: -98.24238 }, // US Census geocoder 2026-10-08 (was 70.9 km off)
     phone: "+1 956-680-9602",
-    website: "https://rgvpadelclub.com",
+    website: "https://playtomic.com/clubs/rgv-padel-club", // rgvpadelclub.com lapsed to a GoDaddy parking page 2026-11 (registration expired 2026-11-14)
+    bookingUrl: "https://playtomic.com/clubs/rgv-padel-club",
     rating: 4.7,
     reviewCount: 8,
     openingHours: {
@@ -8334,7 +8335,8 @@ export const padelCourts: PadelCourt[] = [
     state: "TX",
     zipCode: "78572",
     phone: "956-957-8819",
-    website: "https://rgvpadelclub.com",
+    website: "https://playtomic.com/clubs/rgv-padel-pickleball-club", // rgvpadelclub.com lapsed to a GoDaddy parking page 2026-11 (registration expired 2026-11-14)
+    bookingUrl: "https://playtomic.com/clubs/rgv-padel-pickleball-club",
     reviewCount: 6,
     rating: 5,
     openingHours: {
@@ -8750,7 +8752,7 @@ export const padelCourts: PadelCourt[] = [
       "EV charging",
       "10X Health partnership",
     ],
-    coordinates: { lat: 25.9582, lng: -80.1376 }, // coordinates estimated
+    coordinates: { lat: 25.94972, lng: -80.14259 }, // US Census geocoder 2026-11-23 (was about 1 km off)
     instagram: "@iconpadel_",
     facebook: "https://www.facebook.com/61579629994367",
     membersOnly: false,
@@ -12361,7 +12363,7 @@ export const padelCourts: PadelCourt[] = [
     website: "https://acepadel.com/denver",
     rating: 0,
     reviewCount: 0,
-    description: "Ace Padel Denver is converting the former Great Divide Brewing taproom in the RiNo district into a padel club with seven courts, five indoor and two outdoor. It is the Miami-based operator's second US location. The club site says it opens in October 2026, and its Playtomic page lists activities from November 12.",
+    description: "Ace Padel Denver is converting the former Great Divide Brewing taproom in the RiNo district into a padel club with seven courts, five indoor and two outdoor. It is the Miami-based operator's second US location. The club site says it opens in November 2026, and guests will pay $40 per 90-minute session once bookings open on Playtomic.",
     numberOfCourts: 7,
     courtSurface: "Synthetic turf (artificial grass)",
     courtType: "both",
@@ -12369,7 +12371,8 @@ export const padelCourts: PadelCourt[] = [
     outdoorCourts: 2,
     coordinates: { lat: 39.77039, lng: -104.97905 }, // US Census geocoder 2026-10-13
     membersOnly: false,
-    verificationDate: "2026-10-13",
+    bookingUrl: "https://playtomic.com/clubs/ace-padel-denver",
+    verificationDate: "2026-11-23", // acepadel.com/denver ("Opening November 2026", 5 indoor + 2 outdoor, $40 guest session) checked 2026-11-23
     status: "coming_soon",
     verified: false,
   },
@@ -12766,12 +12769,13 @@ export const padelCourts: PadelCourt[] = [
     website: "https://racquetsatthepoint.com",
     rating: 0,
     reviewCount: 0,
-    description: "East Potomac Racquet Sports is a racquet club under construction in East Potomac Park in Washington, with padel planned as one of its three sports. The club had expected to open in the summer of 2026 and its website still says it is coming soon. It has not published how many padel courts it will have.",
+    description: "East Potomac Racquet Sports is a racquet club under construction in East Potomac Park in Washington, with padel planned as one of its three sports. The club had expected to open in the summer of 2026, and its website still says it is coming soon to East Potomac Park with no new date. Its site lists two glass padel courts.",
+    numberOfCourts: 2,
     courtType: "outdoor",
     coordinates: { lat: 38.8745, lng: -77.0265 }, // approximate, East Potomac Park
     status: "coming_soon",
     verified: false,
-    verificationDate: "2026-09-29",
+    verificationDate: "2026-11-23", // racquetsatthepoint.com ("Coming soon to East Potomac Park", padel "2 Glass Courts") checked 2026-11-23
   },
   {
     id: 470,
@@ -12996,16 +13000,20 @@ export const padelCourts: PadelCourt[] = [
     website: "https://www.casadepadelhtx.com",
     rating: 0,
     reviewCount: 0,
-    description: "Casa de Padel HTX is a padel club near downtown Houston with indoor and covered outdoor courts and round-the-clock access. USA Padel lists three courts here. The club sells memberships and says it opens in fall 2026.",
+    description: "Casa de Padel HTX is a padel club near downtown Houston with indoor and covered outdoor courts and round-the-clock access. Its Playtomic page lists three courts, two indoor and one roofed outdoor. The club sells memberships and says it opens in late 2026: its website says fall and its Instagram says winter.",
     numberOfCourts: 3,
     courtType: "both",
+    indoorCourts: 2,
+    outdoorCourts: 1,
+    bookingUrl: "https://playtomic.com/clubs/casa-de-padel-htx",
+    instagram: "https://www.instagram.com/casadepadel.htx/",
     phone: "(713) 568-6838",
     email: "support@casadepadelhtx.com",
     membersOnly: false,
-    coordinates: { lat: 29.772, lng: -95.375 }, // approximate
+    coordinates: { lat: 29.77734, lng: -95.376 }, // US Census geocoder 2026-11-23 (was about 600 m off)
     status: "coming_soon",
-    verified: true,
-    verificationDate: "2026-09-29",
+    verified: true, // Playtomic casa-de-padel-htx (3 courts, COMING SOON), casadepadelhtx.com ("Opening Fall 2026"), checked 2026-11-23
+    verificationDate: "2026-11-23",
   },
   {
     id: 482,
@@ -13103,17 +13111,19 @@ export const padelCourts: PadelCourt[] = [
   {
     id: 486,
     name: "The Club at Marlboro",
-    address: "414 Texas Road",
+    address: "414 Texas Road, Unit 104",
     city: "Morganville",
     state: "NJ",
     zipCode: "07751",
-    description: "The Club at Marlboro is a padel and pickleball venue planned for Morganville in Marlboro Township, the second New Jersey location from the team behind The Club at Monroe. The building is planned with two regulation padel courts, nine pickleball courts and three golf simulators, plus a recovery suite with red light therapy, cryotherapy, compression therapy and an infrared sauna. The building is 35,000 square feet. The club is taking pre-registrations for founding memberships and grand-opening events, with court booking through CourtReserve. The club told us the courts open for play on November 2, 2026, with a grand opening planned for December or January.",
+    description: "The Club at Marlboro is a padel and pickleball venue planned for Morganville in Marlboro Township, the second New Jersey location from the team behind The Club at Monroe. The building is planned with two regulation padel courts, nine pickleball courts and three golf simulators, plus a recovery suite with red light therapy, cryotherapy, compression therapy and an infrared sauna. The building is 35,000 square feet. The club is taking pre-registrations for founding memberships and grand-opening events, with court booking through CourtReserve. The club told us in October that courts would open on November 2, 2026, but its site now says it opens in November 2026 and no padel times were bookable on November 23. A grand opening is planned for December or January.",
     numberOfCourts: 2,
     courtType: "indoor",
     amenities: ["recovery suite", "cryotherapy", "infrared sauna", "free parking", "equipment rental", "event rooms"],
     membersOnly: false,
     coordinates: { lat: 40.3753, lng: -74.2697 }, // Census geocoder, 414 Texas Rd (2026-10-21)
     website: "https://theclubnj.com/marlboro/",
+    bookingUrl: "https://app.courtreserve.com/online/publicbookings/21858",
+    phone: "(732) 400-1755",
     openingHours: {
       monday: "7h-23h",
       tuesday: "7h-23h",
@@ -14358,7 +14368,7 @@ export const padelCourts: PadelCourt[] = [
     email: "info@padeln9ne.com",
     website: "https://padeln9ne.com/san-marcos/",
     reviewCount: 0,
-    description: "Padel N9NE San Marcos is the second Padel N9NE club, planned for North City Drive in San Marcos with four courts, a clubhouse and pro coaching. The club says it is slated to open in late November 2026, and its founding memberships have sold out.",
+    description: "Padel N9NE San Marcos is the second Padel N9NE club, planned for North City Drive in San Marcos with four courts, a clubhouse and pro coaching. The club says courts and memberships open on November 30, 2026, and its founding memberships have sold out.",
     numberOfCourts: 4,
     amenities: ["clubhouse", "pro shop"],
     coordinates: { lat: 33.13434, lng: -117.16294 }, // approximate: North City Drive street point (OpenStreetMap); the Census geocoder has no match for this address, 2026-10-31
@@ -14368,8 +14378,8 @@ export const padelCourts: PadelCourt[] = [
     membersOnly: false,
     pricingText: "Founding membership (P9 Hybrid): $80/month or $960/year. Source: padeln9ne.com, Oct 2026",
     status: "coming_soon",
-    verified: true, // padeln9ne.com/san-marcos (address, "Four courts", "Club slated to open late November", founding memberships sold out), checked 2026-11-09
-    verificationDate: "2026-11-09",
+    verified: true, // padeln9ne.com/san-marcos (address, "Four courts", "Club slated to open late November", founding memberships sold out), checked 2026-11-09; "Courts & memberships open November 30", checked 2026-11-23
+    verificationDate: "2026-11-23",
   },
   {
     id: 536,
@@ -14514,15 +14524,15 @@ export const padelCourts: PadelCourt[] = [
     website: "https://www.cincinnatisportsclub.com/padel",
     facebook: "https://www.facebook.com/CincinnatiSportsClub",
     reviewCount: 0,
-    description: "Cincinnati Sports Club is a private health and racquet club on Red Bank Road that is adding two covered outdoor padel courts. The club lists the courts as coming in early November 2026 and says members pay no court fees.",
+    description: "Cincinnati Sports Club is a private health and racquet club on Red Bank Road with two covered outdoor padel courts, which opened in November 2026. The courts are for club members, who pay no court fees.",
     numberOfCourts: 2,
     courtType: "outdoor",
     outdoorCourts: 2,
     coordinates: { lat: 39.144753, lng: -84.405038 }, // US Census geocoder 2026-11-09
     membersOnly: true,
-    status: "coming_soon",
-    verified: true, // cincinnatisportsclub.com/padel ("two covered outdoor padel courts", "Coming early November 2026!", "No court fees for Club members"), checked 2026-11-09
-    verificationDate: "2026-11-09",
+    status: "open",
+    verified: true, // cincinnatisportsclub.com/padel ("covered outdoor courts - NOW OPEN!", "No court fees for Club members"), checked 2026-11-23; Local 12 2026-11-01
+    verificationDate: "2026-11-23",
   },
   {
     id: 543,
@@ -14610,6 +14620,75 @@ export const padelCourts: PadelCourt[] = [
     status: "coming_soon",
     verified: true, // quailvalleygolfclub.com construction update ("Padel Courts 35%", "Raquets Coming 2027") + Vero News 2025-09-04 (managing partner Kevin Given: five padel courts), checked 2026-11-16
     verificationDate: "2026-11-16",
+  },
+  {
+    id: 547,
+    name: "Boca Paddle by CityPickle",
+    address: "50 W Jeffery St",
+    city: "Boca Raton",
+    state: "FL",
+    zipCode: "33487",
+    website: "https://www.bocapaddleclub.com",
+    instagram: "https://www.instagram.com/bocapaddle",
+    facebook: "https://www.facebook.com/bocapaddleclub",
+    reviewCount: 0,
+    description: "Boca Paddle by CityPickle is a climate-controlled racquet club on West Jeffery Street with six padel courts, two indoor and four covered outdoor, alongside 19 pickleball courts. It opened in November 2026. The club runs on memberships, and non-members can book padel courts with a day pass through the CityPickle app.",
+    numberOfCourts: 6,
+    courtType: "both",
+    indoorCourts: 2,
+    outdoorCourts: 4,
+    amenities: ["19 pickleball courts", "day passes"],
+    coordinates: { lat: 26.40185, lng: -80.07939 }, // US Census geocoder 2026-11-23, matched 100 Jeffery St on the same block; no exact match for 50 W Jeffery St
+    membersOnly: false,
+    pricingText: "Non-member court rental: indoor $120/hour peak, $75/hour off-peak; covered outdoor $100/hour peak, $60/hour off-peak, per court. Off-peak is Mon-Fri 10am-4pm. Non-members also need a day pass, $40 per person ($35 Boca Raton residents). Source: bocapaddleclub.com, Nov 2026",
+    status: "open",
+    verified: true, // bocapaddleclub.com /play and /contact (address, 2 indoor + 4 covered padel courts, prices) + CityPickle press release 2026-10-21 (grand opening Nov 18) + WPTV ("officially welcoming players"), checked 2026-11-23
+    verificationDate: "2026-11-23",
+    ogImageUrl: "/images/courts/boca-paddle-by-citypickle.webp",
+  },
+  {
+    id: 548,
+    name: "Quail Creek Country Club",
+    address: "13300 Valewood Dr",
+    city: "Naples",
+    state: "FL",
+    zipCode: "34119",
+    phone: "(239) 597-2831",
+    website: "https://www.quailcreekcc.com",
+    reviewCount: 0,
+    description: "Quail Creek Country Club, the private club in North Naples, has built a three-court padel complex with glass walls next to its tennis and pickleball courts. The club announced the finished courts on November 18, 2026 and says it plans year-round programming. The courts are for members.",
+    numberOfCourts: 3,
+    courtType: "outdoor",
+    outdoorCourts: 3,
+    coordinates: { lat: 26.29457, lng: -81.73213 }, // US Census geocoder 2026-11-23
+    membersOnly: true,
+    status: "coming_soon",
+    verified: true, // Quail Creek CC release in Links Living 2026-11-18 ("newly built three-court padel complex", programming to roll out) + Club & Resort Business 2026-04-15 groundbreaking; quailcreekcc.com address and phone, checked 2026-11-23
+    verificationDate: "2026-11-23",
+  },
+  {
+    id: 549,
+    name: "M Padel Minneapolis",
+    address: "651 Douglas Dr N",
+    city: "Golden Valley",
+    state: "MN",
+    zipCode: "55422",
+    email: "contact@mpadel.com",
+    website: "https://mouratogloupadel.com/clubs/usa/minneapolis/",
+    reviewCount: 0,
+    description: "M Padel Minneapolis is a Mouratoglou padel club planned for the Golden Valley Business Center on Douglas Drive, just west of Minneapolis. The club lists seven indoor padel courts, locker rooms with showers, a pro shop and racket rental. No opening date has been published.",
+    numberOfCourts: 7,
+    courtType: "indoor",
+    indoorCourts: 7,
+    amenities: ["locker rooms", "showers", "pro shop", "racket rental", "parking"],
+    coordinates: { lat: 44.98602, lng: -93.36031 }, // US Census geocoder 2026-11-23
+    instagram: "https://www.instagram.com/mouratoglou_padel/",
+    chainName: "M Padel",
+    locationName: "Minneapolis",
+    rentalAvailable: true,
+    status: "coming_soon",
+    verified: true, // mouratogloupadel.com/clubs/usa/minneapolis (address, "7 premium indoor padel courts"), checked 2026-11-23
+    verificationDate: "2026-11-23",
   },
 ];
 
