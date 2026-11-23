@@ -41,6 +41,22 @@ export interface ChangelogEntry {
 export const changelog: ChangelogEntry[] = [
   // ---------------------------------------------------------------- November 2026
   {
+    date: "2026-11-23",
+    type: "added",
+    title: "3 clubs added in Florida and Minnesota",
+    note: "Boca Paddle by CityPickle opened in Boca Raton in November with six padel courts, two indoor and four covered, and day passes for non-members. Quail Creek Country Club in Naples has finished three glass-walled courts for members and is listed as coming soon until play starts. M Padel Minneapolis lists seven indoor courts on Douglas Drive in Golden Valley, with no opening date yet.",
+    clubs: ["Boca Paddle by CityPickle", "Quail Creek Country Club", "M Padel Minneapolis"],
+    commit: "2798e4e",
+  },
+  {
+    date: "2026-11-23",
+    type: "updated",
+    title: "Cincinnati Sports Club now open, 8 more clubs updated",
+    note: "Cincinnati Sports Club's two covered padel courts are open for members. Both RGV Padel clubs now link to their Playtomic pages because rgvpadelclub.com lapsed. Icon Padel Club and Casa de Padel HTX got corrected map pins, and Casa de Padel now shows two indoor and one outdoor court. Ace Padel Denver now says November 2026, East Potomac Racquet Sports lists two glass courts, The Club at Marlboro has its phone and booking page, and Padel N9NE San Marcos opens on November 30.",
+    clubs: ["Cincinnati Sports Club", "RGV Padel Club", "RGV Padel & Pickleball Club", "Icon Padel Club", "Casa de Padel HTX", "Ace Padel Denver", "East Potomac Racquet Sports", "The Club at Marlboro", "Padel N9NE San Marcos"],
+    commit: "2798e4e",
+  },
+  {
     date: "2026-11-16",
     type: "added",
     title: "Quail Valley Racquets Complex in Vero Beach added as coming soon",
