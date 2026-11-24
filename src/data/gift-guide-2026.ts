@@ -453,18 +453,18 @@ export const GIFT_SECTIONS: GiftSection[] = [
       'Padel balls lose pressure within a few sessions and overgrips wear through in weeks, so the people who play the most go through both constantly. Give a full supply and it gets used.',
     items: [
       {
-        id: 'head-pro-s-box-24',
-        name: 'HEAD Padel Pro S+ Balls, box of 24 cans',
-        store: 'Padel USA',
-        href: pu('head-padel-pro-s-balls'),
-        price: 164.95,
-        priceLabel: '$164.95 for 24 cans',
+        id: 'head-pro-s-can',
+        name: 'HEAD Padel Pro S+ Balls, 3-ball can',
+        store: 'Amazon',
+        href: amazonLink('B0DHWHX9SG'),
+        price: 14.95,
+        priceLabel: '$14.95 a can',
         image: puImg('Head_Pro_S_Padel_Balls_PadelUSA_store_1_15202316-24e1-4189-a256-5701361a8e4d.webp'),
-        verdict: 'A season of fresh balls.',
+        verdict: 'Fresh balls for the next game.',
         body:
-          'The ball most US clubs play. A box of 24 cans covers months of games. Padel USA also sells it by the can ($7.49) or in a 3-can pack ($19) if you want a smaller stocking stuffer.',
+          'The ball most US clubs play, sold by the 3-ball can. Balls go flat within a few sessions, so a few cans in a stocking all get used.',
         bestFor: 'Anyone who brings the balls to their weekly game',
-        tags: both(164.95),
+        tags: both(14.95),
       },
       {
         id: 'siux-pro-overgrip-12',

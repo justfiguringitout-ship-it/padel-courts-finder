@@ -142,6 +142,9 @@ export interface PadelUsaProduct {
  * edition, the page reviews the 2023 one Amazon sells). Rechecked 2026-11-03:
  * the Optix V1 is still sold out, and Padel USA's NOX AT10 and Bullpadel
  * Neuron rackets are newer or different editions from the ones reviewed.
+ * Removed 2026-11-24: HEAD Padel Pro S+ balls (B0DHWHX9SG), sold out at
+ * Padel USA in every size (one can, 3-can pack, box of 24). Amazon has the
+ * 3-ball can in stock at $14.95.
  */
 export const PADEL_USA: Record<string, PadelUsaProduct> = {
   // Wilson Bela Pro V3: same racket, same $399, Amazon down to 1 left
@@ -161,8 +164,6 @@ export const PADEL_USA: Record<string, PadelUsaProduct> = {
   // Babolat Court Lite backpack (black, also blue and multicolor), $64.95 in
   // stock at Padel USA vs $74.00 on Amazon from a third-party seller
   B0F2YBVGMG: { url: 'https://padelusa.com/products/babolat-court-backpack-lite-black-2025-padel-bag', storeName: 'Babolat COURT Backpack LITE', price: '$64.95', priceValue: '64.95', checked: '2026-11-03' },
-  // HEAD Padel Pro S+ balls: $7.49 a can at Padel USA vs $14.95 on Amazon
-  B0DHWHX9SG: { url: 'https://padelusa.com/products/head-padel-pro-s-balls', storeName: 'Head Padel Pro S+ Balls', price: '$7.49', priceValue: '7.49', checked: '2026-10-15' },
 };
 
 /** The Padel USA entry for an Amazon link or ASIN, if we link one */
@@ -240,8 +241,9 @@ export interface HeadProduct {
  * - HEAD Extreme Pro 2025 (B0FNRQ839K): HEAD sells it, $299.95 in stock, but
  *   Padel USA has it at the same price and stays the main store.
  * - HEAD Padel Pro S+ balls (B0DHWHX9SG): HEAD's single-can page has no price
- *   and no Add to Bag (the 24-can box shows $164.95 but no Add to Bag either);
- *   Padel USA stays at $7.49 a can.
+ *   and no Add to Bag (the 24-can box shows $164.95 but no Add to Bag either).
+ *   Rechecked 2026-11-24: still no Add to Bag on the 24-can box, so Amazon
+ *   stays the only store while Padel USA is sold out.
  * - HEAD Sprint Pro 4.0 Women (B0G3RVSK4J): HEAD lists one colorway (Light
  *   Blue/Dark Blue, $109), out of stock in every size.
  * - HEAD Extreme Evo (B0CGRV795T): not sold on HEAD's US store.
