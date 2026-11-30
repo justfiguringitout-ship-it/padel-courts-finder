@@ -41,6 +41,22 @@ export interface ChangelogEntry {
 export const changelog: ChangelogEntry[] = [
   // ---------------------------------------------------------------- November 2026
   {
+    date: "2026-11-30",
+    type: "added",
+    title: "18 clubs added in nine states and Puerto Rico",
+    note: "Open now: Prive Padel Miami in Coral Gables, OKC Tennis Center in Oklahoma City, Trosky Sports Club near Austin and Smash Labs Racquet Club in Guaynabo, plus the members' courts at Windsor in Vero Beach and Germantown Cricket Club in Philadelphia. Ox Ridge Padel in Darien and the Westerly town courts are closed for the winter. Ten are coming soon, with Elite Padel Orlando giving December 5 as its opening night.",
+    clubs: ["Prive Padel Miami", "OKC Tennis Center", "Trosky Sports Club", "Smash Labs Racquet Club", "Windsor", "Germantown Cricket Club", "Ox Ridge Padel", "Westerly Municipal Padel Courts", "Elite Padel Orlando", "Knickerbocker Country Club", "Smash Point Club Orlando", "Smash Point Club Fort Myers", "Unico Club Weston", "The Pickleball Grove", "TEMPO Heights", "Charleston Racquet Club", "Social District Houston", "PATL Kirkland"],
+    commit: "e6f1448",
+  },
+  {
+    date: "2026-11-30",
+    type: "updated",
+    title: "Padel N9NE San Marcos and Quail Creek now open, 18 more clubs updated",
+    note: "Padel N9NE San Marcos gave November 30 as its opening day and its courts are bookable online. Quail Creek Country Club opened its three courts to members on November 5. Padel Connect CT now has its Bristol address and eight planned courts, NewGen Racquet Club no longer shows a court count the club has not published, and Padel in Orlando is now listed as outdoor. Let's Go Pickleball & Padel, BullDog, SVB and Mouratoglou San Antonio got corrected map pins. The rest are new dates, hours, phone numbers or booking links.",
+    clubs: ["Padel N9NE San Marcos", "Quail Creek Country Club", "Padel Connect CT", "NewGen Racquet Club", "Padel in Orlando", "Let's Go Pickleball & Padel", "BullDog Padel Club", "SVB Tennis & Wellness Center", "Mouratoglou Tennis Center San Antonio", "Ace Padel Denver", "The Club at Marlboro", "Three Rackets", "Oakland Padel", "Cali Padel Club", "PDL Sports & Social Club", "Icon Padel Club", "Los Angeles Padel Club", "EVO Padel", "Open Play Pickleball and Padel Club", "Bath & Racquet House"],
+    commit: "e6f1448",
+  },
+  {
     date: "2026-11-23",
     type: "added",
     title: "3 clubs added in Florida and Minnesota",

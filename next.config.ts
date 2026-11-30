@@ -169,7 +169,6 @@ const nextConfig: NextConfig = {
 
       // === Junk entries → /search (7) ===
       { source: '/courts/north-park-paddle-courts', destination: '/search', permanent: true },
-      { source: '/courts/trosky-sports-club', destination: '/search', permanent: true },
       { source: '/courts/pick-and-paddle', destination: '/search', permanent: true },
       { source: '/courts/somos-padel-llc', destination: '/search', permanent: true },
       { source: '/courts/bowlero-miami-fl', destination: '/search', permanent: true },
