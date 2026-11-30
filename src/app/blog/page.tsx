@@ -680,7 +680,7 @@ const blogPosts: BlogPost[] = [
     slug: 'best-padel-rackets-intermediate',
     title: 'Best Padel Rackets for Intermediate Players (2026)',
     category: 'equipment',
-    excerpt: 'Ready to upgrade? The 5 best intermediate padel rackets from $209\u2013$260. Carbon faces, teardrop shapes, and more power for advancing players.',
+    excerpt: 'Ready to upgrade? The 6 best intermediate padel rackets from $149\u2013$260, ranked by our review scores, every one sold by a US store today.',
     date: '2026-03-24',
     readTime: '9 min read',
     imageAlt: 'Best intermediate padel rackets 2026',

@@ -96,7 +96,7 @@ const faqData = {
       "name": "Is there a lightweight padel racket for intermediate players?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not a dedicated one among the rackets we have rated. Our intermediate picks run heavier: the NOX ML10 Pro Cup Rough Surface, our first intermediate pick, is 360 to 375g, and the Wilson Blade Elite V2 is 360g. The closest options are the NOX Pro Cup USPA Edition at 360 to 365g, which adds a carbon frame and 6/10 power but is sold out in the US, and the Adidas Adipower, which lets you add weight as you improve."
+        "text": "Not a dedicated one among the rackets we have rated. Our intermediate picks run heavier: the NOX ML10 Pro Cup Rough Surface, the honourable mention in our intermediate guide, is 360 to 375g, and the Wilson Blade Elite V2 is 360g. The closest options are the NOX Pro Cup USPA Edition at 360 to 365g, which adds a carbon frame and 6/10 power but is sold out in the US, and the Adidas Adipower, which lets you add weight as you improve."
       }
     },
     {
@@ -549,7 +549,7 @@ export default function LightweightRacketsPage() {
                 </div>
                 <div className="bg-white border border-stone-200 rounded-lg p-5">
                   <h3 className="font-semibold text-foreground mb-2">Is there a lightweight padel racket for intermediate players?</h3>
-                  <p className="text-stone-600 text-sm leading-relaxed">Not a dedicated one among the rackets we have rated. The picks in our <Link href="/blog/best-padel-rackets-intermediate" className="text-padel-green hover:underline">intermediate guide</Link> run heavier: the NOX ML10 Pro Cup Rough Surface, our first intermediate pick, is 360 to 375g, and the Wilson Blade Elite V2 is 360g. The closest options are the NOX Pro Cup USPA Edition at 360 to 365g, which adds a carbon frame and 6/10 power but is sold out in the US, and the Adidas Adipower, which lets you add weight as you improve.</p>
+                  <p className="text-stone-600 text-sm leading-relaxed">Not a dedicated one among the rackets we have rated. The picks in our <Link href="/blog/best-padel-rackets-intermediate" className="text-padel-green hover:underline">intermediate guide</Link> run heavier: the NOX ML10 Pro Cup Rough Surface, the honourable mention in our intermediate guide, is 360 to 375g, and the Wilson Blade Elite V2 is 360g. The closest options are the NOX Pro Cup USPA Edition at 360 to 365g, which adds a carbon frame and 6/10 power but is sold out in the US, and the Adidas Adipower, which lets you add weight as you improve.</p>
                 </div>
                 <div className="bg-white border border-stone-200 rounded-lg p-5">
                   <h3 className="font-semibold text-foreground mb-2">Is a lighter padel racket better for tennis elbow?</h3>
