@@ -6,6 +6,7 @@ import { GiftFilter } from "@/components/gift-guide/gift-filter";
 import {
   ALL_GIFT_ITEMS,
   CLUB_GIFT_CARDS,
+  CLUB_OFFERS_CHECKED_LABEL,
   EXPERIENCES,
   GIFT_GUIDE_CHECKED,
   GIFT_GUIDE_CHECKED_LABEL,
@@ -17,7 +18,7 @@ import {
 
 const PAGE_URL = "https://www.padelcourtsfinder.com/blog/padel-gifts";
 const TITLE = "Best Padel Gifts 2026: The Holiday Gift Guide for Serious Players";
-const GIFT_COUNT = ALL_GIFT_ITEMS.length + EXPERIENCES.length;
+const GIFT_COUNT = ALL_GIFT_ITEMS.filter((i) => i.href).length + EXPERIENCES.length;
 const DESCRIPTION = `${GIFT_COUNT} padel gifts serious players actually want: 2027 pro rackets, tour bags, padel shoes for him and her, Normatec and Theragun recovery, and padel experiences from a session with a pro to a Ritz-Carlton padel weekend. Prices checked ${GIFT_GUIDE_CHECKED_LABEL}.`;
 
 export const metadata: Metadata = {
@@ -34,19 +35,19 @@ const money = (n: number) =>
 const FAQS = [
   {
     q: "What is the best padel gift for him?",
-    a: "For a regular player, the Wilson Rush Pro 5 padel shoes ($170, every size from 8.5 to 11.5 in stock) or the Babolat RH Pro Juan Lebrón tour bag ($165). For an advanced player who follows the pro tour, Agustín Tapia's NOX Genius 18K Alum 2027 ($450) or Arturo Coello's HEAD Coello Pro 2026 ($374.95).",
+    a: "For a regular player, the Wilson Rush Pro 5 padel shoes ($170, every size from 8.5 to 11.5 in stock) or the Babolat RH Pro Juan Lebrón tour bag ($123.75). For an advanced player who follows the pro tour, Agustín Tapia's NOX Genius 18K Alum 2027 or Arturo Coello's HEAD Coello Pro 2026 ($349.95).",
   },
   {
     q: "What is the best padel gift for her?",
-    a: "The Wilson Intrigue Tour women's padel shoes ($170, three colorways, nearly every size in stock), the Lacoste L-Paletero bag ($149.95), or the Wilson Blade V4 racket ($279), a forgiving teardrop that suits most club players.",
+    a: "The Wilson Intrigue Tour women's padel shoes ($170, three colorways, nearly every size in stock), the Lacoste L-Paletero bag ($149.95), or the Wilson Blade V4 racket, a forgiving teardrop that suits most club players.",
   },
   {
     q: "Should I gift a padel racket if I don't know their level?",
-    a: "Yes, if you stay with teardrop or round rackets. The Wilson Blade V4 ($279), Bullpadel Neuron 02 2026 ($296.80) and HEAD Speed Pro ($249.95) suit the widest range of club players. Avoid diamond-shaped pro rackets unless you know they already play one. If you are unsure, a Padel USA e-gift card ($50 to $1,000) lets them choose.",
+    a: "Yes, if you stay with teardrop or round rackets. The Wilson Blade V4, Bullpadel Neuron 02 2026 ($254) and HEAD Speed Pro ($249.95) suit the widest range of club players. Avoid diamond-shaped pro rackets unless you know they already play one. If you are unsure, a Padel USA e-gift card ($50 to $1,000) lets them choose.",
   },
   {
     q: "What do you get a padel player who has everything?",
-    a: "An experience: a session or a match with a pro coach (Moorestown Padel Club sells them from $50 to $800), tickets to the Pro Padel League Finals in Miami (December 3 to 6, 2026), a padel weekend at the Ritz-Carlton Key Biscayne (from $1,329 plus tax), or Hyperice Normatec 3 compression boots ($899) for recovery.",
+    a: "An experience: a session or a match with a pro coach (Moorestown Padel Club sells them from $50 to $800), tickets to the Pro Padel League Finals in Miami (December 3 to 6, 2026), a padel weekend at the Ritz-Carlton Key Biscayne (from $1,329 plus tax), or Hyperice Normatec 3 compression boots for recovery.",
   },
   {
     q: "Can I buy a gift card for a padel club?",
@@ -79,7 +80,7 @@ const faqData = {
 const itemListData = {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  itemListElement: ALL_GIFT_ITEMS.map((item, i) => ({
+  itemListElement: ALL_GIFT_ITEMS.filter((i) => i.href && !i.priceUnread).map((item, i) => ({
     "@type": "ListItem",
     position: i + 1,
     item: {
@@ -161,9 +162,17 @@ function GiftCard({ item }: { item: GiftItem }) {
       <div className="flex flex-1 flex-col border-t border-stone-100 p-5">
         <h3 className="text-lg font-bold leading-snug text-foreground">{item.name}</h3>
         <div className="mt-1 flex flex-wrap items-baseline gap-x-2 text-sm">
-          <span className="font-bold text-padel-green-dark">{item.priceLabel ?? money(item.price)}</span>
-          {item.compareAt && <span className="text-stone-400 line-through">{money(item.compareAt)}</span>}
-          <span className="text-stone-400">at {item.store}</span>
+          {!item.href ? (
+            <span className="text-stone-500">Sold out at {item.store} on {GIFT_GUIDE_CHECKED_LABEL}</span>
+          ) : item.priceUnread ? (
+            <span className="text-stone-500">See the current price at {item.store}</span>
+          ) : (
+            <>
+              <span className="font-bold text-padel-green-dark">{item.priceLabel ?? money(item.price)}</span>
+              {item.compareAt && <span className="text-stone-400 line-through">{money(item.compareAt)}</span>}
+              <span className="text-stone-400">at {item.store}</span>
+            </>
+          )}
         </div>
         <p className="mt-3 font-semibold leading-snug text-stone-800">{item.verdict}</p>
         <p className="mt-2 text-sm leading-relaxed text-stone-600">{item.body}</p>
@@ -172,9 +181,11 @@ function GiftCard({ item }: { item: GiftItem }) {
           {item.skipIf && <div className="flex gap-1.5"><dt className="font-semibold text-stone-700">Skip if:</dt><dd className="text-stone-600">{item.skipIf}</dd></div>}
         </dl>
         <div className="mt-auto flex flex-wrap items-center gap-x-4 gap-y-2 pt-5">
-          <TrackedLink href={item.href} type="affiliate" productName={item.name} target="_blank" className="inline-flex items-center rounded-lg bg-padel-green px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-padel-green-dark">
-            {buyLabel} &rarr;
-          </TrackedLink>
+          {item.href && (
+            <TrackedLink href={item.href} type="affiliate" productName={item.name} target="_blank" className="inline-flex items-center rounded-lg bg-padel-green px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-padel-green-dark">
+              {buyLabel} &rarr;
+            </TrackedLink>
+          )}
           {item.reviewHref && <Link href={item.reviewHref} className="text-sm font-medium text-stone-600 underline-offset-2 hover:underline">Read our review</Link>}
         </div>
       </div>
@@ -243,10 +254,10 @@ function SectionHeader({ kicker, title, intro }: { kicker: string; title: string
 }
 
 const TOP_PICKS: { label: string; id: string; name: string; note: string }[] = [
-  { label: "Our racket pick", id: "nox-genius-18k-alum-2027", name: "NOX Genius 18K Alum 2027", note: "Tapia's new racket, $450" },
-  { label: "Our safe racket pick", id: "wilson-blade-v4", name: "Wilson Blade V4", note: "Fits most club players, $279" },
+  { label: "Our racket pick", id: "nox-genius-18k-alum-2027", name: "NOX Genius 18K Alum 2027", note: "Tapia's new racket" },
+  { label: "Our safe racket pick", id: "wilson-blade-v4", name: "Wilson Blade V4", note: "Fits most club players" },
   { label: "Our experience pick", id: "moorestown-pro-sessions", name: "A session with a pro", note: "$50 to $800 in NJ" },
-  { label: "Our splurge pick", id: "normatec-3-legs", name: "Normatec 3 boots", note: "Recovery, $899" },
+  { label: "Our splurge pick", id: "normatec-3-legs", name: "Normatec 3 boots", note: "Leg recovery" },
 ];
 
 /* -------------------------------------------------------------------------- */
@@ -305,7 +316,7 @@ export default function PadelGiftsPage() {
                 The people on your list who play padel already pay for court time every week, and many of them have spent $300 or more on a racket. So this guide skips the novelty mugs. It is the gear and experiences a serious player would actually want, chosen by the team that maintains the most complete directory of US padel clubs.
               </p>
               <p>
-                Every product price and stock level was read from the store&apos;s own page on {GIFT_GUIDE_CHECKED_LABEL}. Every club offer comes from the club&apos;s own website. Prices move during the holidays, so check the store page before you buy.
+                Every product price shown was read from the store&apos;s own page on {GIFT_GUIDE_CHECKED_LABEL}. Every club offer comes from the club&apos;s own website, checked {CLUB_OFFERS_CHECKED_LABEL}. Prices move during the holidays, so check the store page before you buy.
               </p>
               <p>
                 If you&apos;re buying a racket and don&apos;t know their level, start with the first section. If they already have everything, skip to the <a href="#experiences" className="font-medium text-padel-green-dark underline underline-offset-2">experiences</a>.
@@ -345,7 +356,7 @@ export default function PadelGiftsPage() {
                   <ul className="mt-3 space-y-2 text-sm leading-relaxed text-stone-600">
                     <li><span className="font-semibold text-stone-800">Look at their current racket.</span> The shape is usually printed on the frame or easy to find by searching its name. If it is round or a teardrop, stay with those shapes.</li>
                     <li><span className="font-semibold text-stone-800">Ask how often they play.</span> Once a week or less: a teardrop like the Blade V4. Three or more times a week and playing tournaments: anything in the next section.</li>
-                    <li><span className="font-semibold text-stone-800">Still unsure?</span> A <a href="#padel-usa-gift-card" className="font-medium text-padel-green-dark underline underline-offset-2">Padel USA e-gift card</a> covers every racket in this guide. Our <Link href="/blog/padel-racket-shapes-explained" className="font-medium text-padel-green-dark underline underline-offset-2">racket shapes guide</Link> explains the difference in two minutes.</li>
+                    <li><span className="font-semibold text-stone-800">Still unsure?</span> A <a href="#padel-usa-gift-card" className="font-medium text-padel-green-dark underline underline-offset-2">Padel USA e-gift card</a> can go toward any racket Padel USA sells. Our <Link href="/blog/padel-racket-shapes-explained" className="font-medium text-padel-green-dark underline underline-offset-2">racket shapes guide</Link> explains the difference in two minutes.</li>
                   </ul>
                 </aside>
               )}
@@ -368,7 +379,7 @@ export default function PadelGiftsPage() {
             <div className="relative mt-12" data-hide-when-filtered>
               <h3 className="text-xl font-bold text-white">Clubs that sell gift cards</h3>
               <p className="mt-2 max-w-2xl text-sm leading-relaxed text-stone-300">
-                Most padel clubs do not sell gift cards on their websites. These {CLUB_GIFT_CARDS.length} do, checked on {GIFT_GUIDE_CHECKED_LABEL}. If their club is not here, call the front desk: many sell credit in person.
+                Most padel clubs do not sell gift cards on their websites. These {CLUB_GIFT_CARDS.length} do, checked on {CLUB_OFFERS_CHECKED_LABEL}. If their club is not here, call the front desk: many sell credit in person.
               </p>
               <ul className="mt-5 divide-y divide-white/10 rounded-xl border border-white/10 md:hidden">
                 {CLUB_GIFT_CARDS.map((c) => (

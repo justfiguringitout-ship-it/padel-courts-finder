@@ -145,6 +145,8 @@ export interface PadelUsaProduct {
  * Removed 2026-11-24: HEAD Padel Pro S+ balls (B0DHWHX9SG), sold out at
  * Padel USA in every size (one can, 3-can pack, box of 24). Amazon has the
  * 3-ball can in stock at $14.95.
+ * Removed 2026-12-01: Wilson Pro Overgrip 12-pack (B002GUEXTQ), sold out at
+ * Padel USA. Amazon has it in stock at $26.99.
  */
 export const PADEL_USA: Record<string, PadelUsaProduct> = {
   // Wilson Bela Pro V3: same racket, same $399, Amazon down to 1 left
@@ -159,8 +161,6 @@ export const PADEL_USA: Record<string, PadelUsaProduct> = {
   B0DPH3GZGN: { url: 'https://padelusa.com/products/babolat-technical-viper-3-0-padel-racket', storeName: 'Babolat Technical Viper 3.0', price: '$234.00', priceValue: '234.00', checked: '2026-11-03', otherModel: true, label: 'Newer 3.0 at Padel USA', alsoLabel: 'newer 3.0 at Padel USA' },
   // Wilson Hurakn Lite men's (white colorways), same $110; Amazon.com ships it
   B0FC8SDHK5: { url: 'https://padelusa.com/products/wilson-hurakn-lite-mens-padel-shoes', storeName: "Wilson Hurakn Lite Men's Padel Shoes", price: '$110.00', priceValue: '110.00', checked: '2026-10-15' },
-  // Wilson Pro Overgrip 12-pack (padel-length version), $27.00 vs $26.99
-  B002GUEXTQ: { url: 'https://padelusa.com/products/wilson-pro-padel-overgrip-12-pack', storeName: 'Wilson Pro Padel Overgrip - 12 pack', price: '$27.00', priceValue: '27.00', checked: '2026-10-15' },
   // Babolat Court Lite backpack (black, also blue and multicolor), $64.95 in
   // stock at Padel USA vs $74.00 on Amazon from a third-party seller
   B0F2YBVGMG: { url: 'https://padelusa.com/products/babolat-court-backpack-lite-black-2025-padel-bag', storeName: 'Babolat COURT Backpack LITE', price: '$64.95', priceValue: '64.95', checked: '2026-11-03' },
