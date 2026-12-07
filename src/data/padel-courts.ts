@@ -8713,7 +8713,7 @@ export const padelCourts: PadelCourt[] = [
   {
     id: 359,
     name: "Icon Padel Club",
-    address: "18851 NE 29th Ave",
+    address: "18847 NE 29th Ave",
     city: "Aventura",
     state: "FL",
     zipCode: "33180",
@@ -8729,9 +8729,10 @@ export const padelCourts: PadelCourt[] = [
       saturday: "7h-23h",
       sunday: "7h-23h",
     },
-    description: "Miami's first covered rooftop luxury padel club with 7 courts, Pilates studio, gym, sauna, cold plunge, pro shop, and F&B options like organic kitchen and bar above the Aventura skyline. The club says it opens soon. Courts are not bookable yet, and clinics are on sale from December 9, 2026.",
+    description: "Miami's first covered rooftop luxury padel club with 7 courts, Pilates studio, gym, sauna, cold plunge, pro shop, and F&B options like organic kitchen and bar above the Aventura skyline. The club says it opens soon, and Playtomic shows public court times and clinics from December 10, 2026.",
     numberOfCourts: 7,
-    courtType: "indoor",
+    courtType: "outdoor",
+    outdoorCourts: 7,
     amenities: [
       "Pilates",
       "gym",
@@ -8743,17 +8744,18 @@ export const padelCourts: PadelCourt[] = [
       "EV charging",
       "10X Health partnership",
     ],
-    coordinates: { lat: 25.94972, lng: -80.14259 }, // US Census geocoder 2026-11-23 (was about 1 km off)
+    coordinates: { lat: 25.94969, lng: -80.142586 }, // US Census geocoder, 18847 NE 29th Ave, 2026-12-07
     instagram: "@iconpadel_",
     facebook: "https://www.facebook.com/61579629994367",
     membersOnly: false,
     socialArea: true,
     foodAndDrink: true,
     bookingUrl: "https://playtomic.com/clubs/icon-padel",
-    pricingText: "Memberships: Royal $350/mo (padel+wellness), Iconic $785/mo (padel+pilates)",
+    pricingText: "Non-member court rental: $200/90 min, per court. Source: Playtomic, Dec 2026",
     courtSurface: "Synthetic turf (artificial grass)",
     status: "coming_soon",
-    verified: false,
+    verified: true, // iconpadelclub.com ("opens soon", 18847 NE 29th Ave, daily 7-23) and Playtomic icon-padel (7 roofed outdoor courts, first public slots Dec 10, $200/90 min); checked 2026-12-07
+    verificationDate: "2026-12-07",
     ogImageUrl: "/images/courts/icon-padel-club.jpg",
   },
   {
@@ -13099,7 +13101,7 @@ export const padelCourts: PadelCourt[] = [
     city: "Morganville",
     state: "NJ",
     zipCode: "07751",
-    description: "The Club at Marlboro is a padel and pickleball venue in Morganville in Marlboro Township, the second New Jersey location from the team behind The Club at Monroe. The building is planned with two regulation padel courts, nine pickleball courts and three golf simulators, plus a recovery suite with red light therapy, cryotherapy, compression therapy and an infrared sauna. The building is 35,000 square feet. The club is taking pre-registrations for founding memberships and grand-opening events, with court booking through CourtReserve. The location has opened for pickleball, and the club's site says padel is coming soon. No padel times were bookable on the days we checked at the end of November 2026.",
+    description: "The Club at Marlboro is a padel and pickleball venue in Morganville in Marlboro Township, the second New Jersey location from the team behind The Club at Monroe. The building is planned with two regulation padel courts, nine pickleball courts and three golf simulators, plus a recovery suite with red light therapy, cryotherapy, compression therapy and an infrared sauna. The building is 35,000 square feet. The club is taking pre-registrations for founding memberships and grand-opening events, with court booking through CourtReserve. The location has opened for pickleball, and the club's site now says padel is coming in the first quarter of 2027. No padel times were bookable on the days we checked at the end of November 2026.",
     numberOfCourts: 2,
     courtType: "indoor",
     amenities: ["recovery suite", "cryotherapy", "infrared sauna", "free parking", "equipment rental", "event rooms"],
@@ -13122,7 +13124,7 @@ export const padelCourts: PadelCourt[] = [
     reviewCount: 0,
     status: "coming_soon",
     verified: false,
-    verificationDate: "2026-11-30",
+    verificationDate: "2026-12-07", // theclubnj.com/marlboro: padel "Coming soon Q1 2027!"
   },
   {
     id: 487,
@@ -13236,7 +13238,17 @@ export const padelCourts: PadelCourt[] = [
     zipCode: "33133",
     website: "https://acepadel.com/coconut-grove",
     reviewCount: 0,
-    description: "ACE Padel Coconut Grove is a padel club under construction at 3805 Grand Ave in Coconut Grove, the Miami-based operator's first US location. It will have five outdoor courts, four of them under a canopy, plus a clubhouse with locker rooms, a pro shop, sauna, cold plunge and food and beverage. Its Playtomic page says the club is for members only, and founding memberships are by invitation.",
+    bookingUrl: "https://playtomic.com/clubs/ace-padel-miami",
+    openingHours: {
+      monday: "6:30-22:30",
+      tuesday: "6:30-22:30",
+      wednesday: "6:30-22:30",
+      thursday: "6:30-22:30",
+      friday: "6:30-22:30",
+      saturday: "6:30-22:30",
+      sunday: "6:30-22:30",
+    },
+    description: "ACE Padel Coconut Grove at 3805 Grand Ave is the operator's first US club, and its own page now says it has opened for members. It has five outdoor courts, four of them under a canopy, plus a clubhouse with locker rooms, a pro shop, sauna, cold plunge and food and beverage. Its Playtomic page says the club is for members only, and founding memberships are by invitation.",
     numberOfCourts: 5,
     courtType: "outdoor",
     indoorCourts: 0,
@@ -13245,9 +13257,9 @@ export const padelCourts: PadelCourt[] = [
     pricingText: "Members (May 2026): 90-minute booking $35 per person ($140 per court). Non-member rates not announced",
     membersOnly: true,
     coordinates: { lat: 25.72765, lng: -80.25469 }, // US Census geocoder 2026-10-13
-    status: "coming_soon",
-    verified: true, // fact-checked 2026-10-13; Playtomic club page "Members only. This club is for members only." and acepadel.com "By invitation only", checked 2026-11-09
-    verificationDate: "2026-11-09",
+    status: "open",
+    verified: true, // acepadel.com/coconut-grove ("Opened for members"), Playtomic ace-padel-miami: court slots Dec 8, clinics Dec 7, Americanos Dec 13/20/27, daily 6:30-22:30; checked 2026-12-07
+    verificationDate: "2026-12-07",
   },
   {
     id: 492,
@@ -14115,7 +14127,7 @@ export const padelCourts: PadelCourt[] = [
     zipCode: "78521",
     phone: "(956) 280-5938",
     email: "info@tt4padel.com",
-    website: "https://www.tt4padelcenter.com",
+    website: "https://playtomic.com/clubs/tt4-padel-center", // tt4padelcenter.com returns 404 since Dec 2026; Instagram active Dec 3
     bookingUrl: "https://playtomic.com/clubs/tt4-padel-center",
     reviewCount: 0,
     openingHours: {
@@ -14137,10 +14149,9 @@ export const padelCourts: PadelCourt[] = [
     facebook: "https://www.facebook.com/p/TT4-Padel-Center-61563072110053/",
     membersOnly: false,
     foodAndDrink: true,
-    pricingText: "Non-member court rental: $60/90 min, $80/2 hours, per court (up to 4 players). Source: tt4padelcenter.com, Oct 2026",
     status: "open",
-    verified: true, // tt4padelcenter.com (address, daily 6:30 AM-midnight, /pricing) and Playtomic club page (7 outdoor panoramic courts), checked 2026-10-31
-    verificationDate: "2026-10-31",
+    verified: true, // Playtomic tt4-padel-center (7 outdoor panoramic courts, daily 06:30-00:00) and Instagram (posts through 2026-12-03, address in bio), checked 2026-12-07
+    verificationDate: "2026-12-07",
   },
   {
     id: 528,
@@ -14370,20 +14381,27 @@ export const padelCourts: PadelCourt[] = [
   {
     id: 536,
     name: "New Orleans Padel Club",
-    address: "425 First St",
+    address: "421 1st St",
     city: "New Orleans",
     state: "LA",
     zipCode: "70130",
     website: "https://neworleanspadelclub.com",
+    bookingUrl: "https://playtomic.com/clubs/new-orleans-padel-club",
+    instagram: "https://www.instagram.com/nopadelclub/",
+    email: "info@neworleanspadelclub.com",
     reviewCount: 0,
-    description: "New Orleans Padel Club is a new racquet club on First Street in the Lower Garden District with four padel courts, four pickleball courts, a pro shop, a lounge and event spaces. Its website still gives an end-of-October 2026 opening, which has passed, and the club has not announced a new date. It is taking waitlist sign-ups.",
+    description: "New Orleans Padel Club is a racquet club on First Street in the Lower Garden District with four outdoor padel courts, four pickleball courts, a pro shop, a lounge and event spaces. Its website now says it is open, and courts and $20 classes are booked on Playtomic.",
     numberOfCourts: 4,
+    courtType: "outdoor",
+    outdoorCourts: 4,
     amenities: ["4 pickleball courts", "pro shop", "lounge", "event spaces"],
-    coordinates: { lat: 29.92215, lng: -90.07477 }, // US Census geocoder 2026-10-31
+    coordinates: { lat: 29.922115, lng: -90.074744 }, // US Census geocoder, 421 1st St, 2026-12-07
     socialArea: true,
-    status: "coming_soon",
-    verified: true, // neworleanspadelclub.com (425 First Street, 4 padel courts, "Coming Soon · Opening End of October"), checked 2026-10-31
-    verificationDate: "2026-10-31",
+    membersOnly: false,
+    pricingText: "Non-member court rental: $60/hour, $75/90 min, $90/2 hours, per court. Source: Playtomic, Dec 2026",
+    status: "open",
+    verified: true, // neworleanspadelclub.com ("NOW OPEN", 421 1st Street) and Playtomic new-orleans-padel-club (live slots Dec 8 on 4 outdoor courts, prices); checked 2026-12-07
+    verificationDate: "2026-12-07",
   },
   {
     id: 537,
@@ -14529,10 +14547,19 @@ export const padelCourts: PadelCourt[] = [
     zipCode: "60642",
     phone: "312-858-9021",
     website: "https://proximopadel.com/goose-island-chicago/",
-    bookingUrl: "https://book.proximopadel.com/book/proximopadel",
+    bookingUrl: "https://goose.proximopadel.com/book",
     instagram: "https://www.instagram.com/proximopadel/",
     reviewCount: 0,
-    description: "Proximo Padel Goose Island is the Chicago operator's second club, at 1060 W Division St. The club says it opens in December 2026 with seven panoramic indoor padel courts and a singles court under ceilings over 25 feet, plus a lounge, smoothie bar and pro shop.",
+    openingHours: {
+      monday: "7h-22h",
+      tuesday: "7h-22h",
+      wednesday: "7h-22h",
+      thursday: "7h-22h",
+      friday: "7h-22h",
+      saturday: "8h-19h",
+      sunday: "8h-17h",
+    },
+    description: "Proximo Padel Goose Island is the Chicago operator's second club, at 1060 W Division St. The club says it opens on December 14, 2026, with booking for non-members from December 7, and has seven panoramic indoor padel courts and a singles court under ceilings over 25 feet, plus a lounge, smoothie bar and pro shop.",
     numberOfCourts: 8,
     courtType: "indoor",
     indoorCourts: 8,
@@ -14543,8 +14570,8 @@ export const padelCourts: PadelCourt[] = [
     membersOnly: false,
     pricingText: "Development clinic: $64 per person for 90 min (non-member), $48 for members. Court rental prices are not published. Source: proximopadel.com/memberships, Nov 2026",
     status: "coming_soon",
-    verified: true, // proximopadel.com/goose-island-chicago ("Coming this December", 7 padel courts plus a singles court, address), checked 2026-11-09
-    verificationDate: "2026-11-09",
+    verified: true, // proximopadel.com/goose-island-chicago ("Opening December 14th", booking opens Dec 7, hours from opening day, 7 padel courts plus a singles court), checked 2026-12-07
+    verificationDate: "2026-12-07",
   },
   {
     id: 544,
@@ -14899,7 +14926,16 @@ export const padelCourts: PadelCourt[] = [
     website: "https://playtomic.com/clubs/elite-padel-indoor-complex", // own site elitepadelorlando.com carries injected spam links, 2026-11-30
     bookingUrl: "https://playtomic.com/clubs/elite-padel-indoor-complex",
     reviewCount: 0,
-    description: "Elite Padel Orlando is an indoor club near Baldwin Park with five doubles courts, one panoramic and four crystal. The club gives its opening night as December 5, 2026, and Playtomic already lists a course starting in December. Court prices have not been published.",
+    openingHours: {
+      monday: "7h-23:30",
+      tuesday: "7h-23:30",
+      wednesday: "7h-23:30",
+      thursday: "7h-23:30",
+      friday: "7h-23:30",
+      saturday: "9h-23:30",
+      sunday: "9h-23:30",
+    },
+    description: "Elite Padel Orlando is an indoor club near Baldwin Park with five doubles courts, one panoramic and four crystal. It held its opening night on December 5, 2026, and courts are now bookable on Playtomic at a soft-opening rate. The club also runs weekly open play and classes.",
     numberOfCourts: 5,
     courtType: "indoor",
     indoorCourts: 5,
@@ -14908,9 +14944,10 @@ export const padelCourts: PadelCourt[] = [
     instagram: "https://www.instagram.com/elitepadelorlando/",
     membersOnly: false,
     foodAndDrink: true,
-    status: "coming_soon",
-    verified: true, // elitepadelorlando.com ("Opening night December 5"), Playtomic elite-padel-indoor-complex (5 indoor courts), checked 2026-11-30
-    verificationDate: "2026-11-30",
+    pricingText: "Non-member court rental (soft-opening rate): $82.50/hour, $120/90 min, $150/2 hours, per court. Source: Playtomic, Dec 2026",
+    status: "open",
+    verified: true, // Playtomic elite-padel-indoor-complex: live public slots Dec 7 on 5 indoor courts, soft-opening prices, hours; checked 2026-12-07
+    verificationDate: "2026-12-07",
   },
   {
     id: 559,
@@ -15099,6 +15136,60 @@ export const padelCourts: PadelCourt[] = [
     status: "coming_soon",
     verified: true, // playpatl.com/kirkland ("Coming soon", 4 courts, indoor, Kirkland WA), checked 2026-11-30
     verificationDate: "2026-11-30",
+  },
+  {
+    id: 568,
+    name: "Open Gate Padel Club",
+    address: "Old Gate Ln",
+    city: "Milford",
+    state: "CT",
+    zipCode: "06460",
+    reviewCount: 0,
+    description: "Open Gate Padel Club is a planned six-court padel building on Old Gate Lane in Milford, next to The Edge Fitness Club, with four indoor and two outdoor courts and about 60 parking spaces. Milford's Planning and Zoning Board approved it unanimously at the start of December 2026, with conditions including a revised drainage plan. The developer hopes to open in spring 2027 if the remaining approvals come through. No website or prices have been published.",
+    numberOfCourts: 6,
+    courtType: "both",
+    indoorCourts: 4,
+    outdoorCourts: 2,
+    coordinates: { lat: 41.22874, lng: -73.02999 }, // approximate: ArcGIS match for 125 Old Gate Ln, the lot next door (the site is listed as 0 Old Gate Lane)
+    status: "coming_soon",
+    verified: true, // Patch Milford 2026-12-04 and New Haven Register via wisevoter 2026-12-04 (P&Z approval, 0 Old Gate Lane, 4 indoor + 2 outdoor, spring target), checked 2026-12-07
+    verificationDate: "2026-12-07",
+  },
+  {
+    id: 569,
+    name: "Luxo Padel Club",
+    address: "671 SW 16th Ter",
+    city: "Pompano Beach",
+    state: "FL",
+    zipCode: "33069",
+    website: "https://playtomic.com/clubs/luxo-padel-club",
+    bookingUrl: "https://playtomic.com/clubs/luxo-padel-club",
+    reviewCount: 0,
+    description: "Luxo Padel Club is a climate-controlled indoor club planned for a 23,500 square foot building in Pompano Beach, with four padel courts and three pickleball courts. Its Playtomic page describes a lounge, pro shop, juice and coffee bar, locker rooms and free parking. No courts are bookable yet and the club has not given an opening date.",
+    numberOfCourts: 4,
+    courtType: "indoor",
+    indoorCourts: 4,
+    amenities: ["3 pickleball courts", "lounge", "pro shop", "juice and coffee bar", "locker rooms", "free parking"],
+    coordinates: { lat: 26.222079, lng: -80.144301 }, // US Census geocoder 2026-12-07
+    foodAndDrink: true,
+    status: "coming_soon",
+    verified: true, // Playtomic luxo-padel-club (address, 4 indoor padel + 3 pickleball, future tense, no courts bookable Dec 7), checked 2026-12-07
+    verificationDate: "2026-12-07",
+  },
+  {
+    id: 570,
+    name: "Austin Country Club",
+    address: "4408 Long Champ Dr",
+    city: "Austin",
+    state: "TX",
+    zipCode: "78746",
+    reviewCount: 0,
+    description: "Austin Country Club, the private golf club west of Lake Austin, is building a padel court area. The City of Austin issued the building permit in September 2026 and construction started that month. The club has not announced how many courts it is building or when they open, and play will be for members.",
+    coordinates: { lat: 30.341676, lng: -97.79817 }, // US Census geocoder 2026-12-07
+    membersOnly: true,
+    status: "coming_soon",
+    verified: true, // City of Austin issued permits: 2026-121061 BP "New Construction of Padel Court Area for Austin Country Club", issued 2026-09-15, active; checked 2026-12-07
+    verificationDate: "2026-12-07",
   },
 ];
 

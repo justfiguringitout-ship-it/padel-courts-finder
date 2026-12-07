@@ -39,6 +39,23 @@ export interface ChangelogEntry {
 }
 
 export const changelog: ChangelogEntry[] = [
+  // ---------------------------------------------------------------- December 2026
+  {
+    date: "2026-12-07",
+    type: "added",
+    title: "3 coming-soon clubs added in Connecticut, Florida and Texas",
+    note: "Milford approved Open Gate Padel Club on Old Gate Lane, with four indoor and two outdoor courts and a spring 2027 target. Luxo Padel Club in Pompano Beach lists four indoor courts on Playtomic with no opening date. Austin Country Club has a city permit for a members' padel court area, under construction since September.",
+    clubs: ["Open Gate Padel Club", "Luxo Padel Club", "Austin Country Club"],
+    commit: "PENDING",
+  },
+  {
+    date: "2026-12-07",
+    type: "updated",
+    title: "Elite Padel Orlando, Ace Padel Coconut Grove and New Orleans Padel Club now open, 4 more clubs updated",
+    note: "Elite Padel Orlando and New Orleans Padel Club have public court times on Playtomic, and Ace Padel Coconut Grove has opened for members. New Orleans Padel Club's address is now 421 1st St, as its site says. Icon Padel Club takes public bookings from December 10 and is now listed with its 18847 NE 29th Ave address and covered outdoor courts. Proximo Padel Goose Island opens December 14, The Club at Marlboro now says padel arrives in early 2027, and TT4 Padel Center links to Playtomic because its website went offline.",
+    clubs: ["Elite Padel Orlando", "Ace Padel Coconut Grove", "New Orleans Padel Club", "Icon Padel Club", "Proximo Padel Goose Island", "The Club at Marlboro", "TT4 Padel Center"],
+    commit: "PENDING",
+  },
   // ---------------------------------------------------------------- November 2026
   {
     date: "2026-11-30",
