@@ -379,6 +379,10 @@ export default function BestPadelRacketsTennisElbow() {
                 <div className="font-semibold text-white">Padel Accessories</div>
                 <p className="text-stone-400 text-sm mt-1">Overgrips and the cheap fixes worth making first</p>
               </Link>
+              <Link href="/blog/padel-gifts" className="bg-white/5 border border-white/10 rounded-lg p-5 hover:bg-white/10 transition-colors">
+                <div className="font-semibold text-white">Best Padel Gifts 2026</div>
+                <p className="text-stone-400 text-sm mt-1">35 gifts serious players actually want, from pro rackets to a padel weekend</p>
+              </Link>
             </div>
           </div>
         </section>
