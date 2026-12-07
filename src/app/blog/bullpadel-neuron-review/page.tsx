@@ -201,7 +201,7 @@ export default function BullpadelNeuronReviewPage() {
           <section>
             <h2 className="text-2xl font-bold text-foreground mb-4">Alternatives worth considering</h2>
             <p className="text-stone-700 leading-relaxed">
-              The <Link href="/blog/nox-ml10-pro-cup-review" className="text-padel-green hover:underline">NOX ML10 Pro Cup</Link> is our top overall pick for intermediate players &mdash; a control-first round racket that rewards improving technique without punishing mishits, and the safer choice if you are not sure you want a hybrid yet. If you have decided you do want to attack, the <Link href="/blog/best-teardrop-padel-rackets" className="text-padel-green hover:underline">teardrop guide</Link> is the next shelf up. The rest of the control field is in our <Link href="/blog/best-padel-rackets-control" className="text-padel-green hover:underline">best control rackets</Link> guide.
+              The <Link href="/blog/nox-ml10-pro-cup-review" className="text-padel-green hover:underline">NOX ML10 Pro Cup</Link> is the honourable mention in our intermediate and control guides &mdash; a control-first round racket that rewards improving technique without punishing mishits, and the safer choice if you are not sure you want a hybrid yet, though no US store sells it today. If you have decided you do want to attack, the <Link href="/blog/best-teardrop-padel-rackets" className="text-padel-green hover:underline">teardrop guide</Link> is the next shelf up. The rest of the control field is in our <Link href="/blog/best-padel-rackets-control" className="text-padel-green hover:underline">best control rackets</Link> guide.
             </p>
           </section>
 

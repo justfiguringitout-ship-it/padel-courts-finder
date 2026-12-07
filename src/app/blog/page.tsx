@@ -401,9 +401,9 @@ const blogPosts: BlogPost[] = [
     slug: 'best-padel-rackets-control',
     title: 'Best Control Padel Rackets (2026) — Top 5 for Precision & Comfort',
     category: 'equipment',
-    excerpt: 'The 5 most precise, arm-friendly rackets from our testing, ranked by control and comfort scores — from an $89 starter to a $260 flagship.',
+    excerpt: 'The 5 most precise, arm-friendly rackets from our testing, ranked by control and comfort scores, every one sold by a US store today — from an $89 starter to a $260 flagship.',
     date: '2026-07-03',
-    readTime: '9 min read',
+    readTime: '10 min read',
     imageAlt: 'Best control padel rackets 2026',
     courtSlug: '',
     priceRange: '$89–$260'
