@@ -1,6 +1,20 @@
 # robots.txt for padelcourtsfinder.com
 # AI leaderboard (which assistants, search engines and crawlers send or bring traffic): https://www.padelcourtsfinder.com/ai-leaderboard
 User-agent: *
+# AI search and answer assistants (they fetch pages to cite in answers)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot
+# AI training crawlers (allowed for visibility; switch to Disallow to opt out)
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
 Allow: /
 
 # Block API routes
