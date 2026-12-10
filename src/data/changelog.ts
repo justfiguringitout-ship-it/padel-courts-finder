@@ -41,6 +41,14 @@ export interface ChangelogEntry {
 export const changelog: ChangelogEntry[] = [
   // ---------------------------------------------------------------- December 2026
   {
+    date: "2026-12-10",
+    type: "updated",
+    title: "Padel Social Bethesda: new hours and clinic price",
+    note: "The owner sent corrected hours (7am to 10:30pm on weekdays, 8am to 10:30pm on weekends) and the clinic price ($55 per hour).",
+    clubs: ["Padel Social Bethesda"],
+    commit: "91f8ddf",
+  },
+  {
     date: "2026-12-07",
     type: "added",
     title: "3 coming-soon clubs added in Connecticut, Florida and Texas",
