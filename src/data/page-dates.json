@@ -148,7 +148,7 @@
   "/courts/regency-padel-miami": "2026-10-08",
   "/courts/padel-life-soccer": "2026-10-19",
   "/courts/rock-creek-tennis-center": "2026-10-08",
-  "/courts/padel-social-bethesda": "2026-10-09",
+  "/courts/padel-social-bethesda": "2026-12-10",
   "/courts/glassbox-padel-club": "2026-11-01",
   "/courts/golden-point-padel": "2026-10-13",
   "/courts/mink-padel": "2026-08-04",
@@ -494,5 +494,5 @@
     "city": "2026-10-31",
     "padelNear": "2026-10-26"
   },
-  "__fallback__": "2026-12-07"
+  "__fallback__": "2026-12-10"
 }
