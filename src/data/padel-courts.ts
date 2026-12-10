@@ -2619,7 +2619,7 @@ export const padelCourts: PadelCourt[] = [
   {
     id: 80,
     name: "Padel Social Bethesda",
-    ownerConfirmedDate: "2026-08-28",
+    ownerConfirmedDate: "2026-12-08",
     address: "5455 Westbard Ave",
     city: "Bethesda",
     state: "MD",
@@ -2632,17 +2632,17 @@ export const padelCourts: PadelCourt[] = [
     courtType: "outdoor",
     amenities: ["Pro Shop", "WhatsApp Community", "First in Montgomery County"],
     openingHours: {
-      monday: "7h-23h",
-      tuesday: "7h-23h",
-      wednesday: "7h-23h",
-      thursday: "7h-23h",
-      friday: "7h-23h",
-      saturday: "7h-23h",
-      sunday: "7h-23h"
-    },
+      monday: "7h-22h30",
+      tuesday: "7h-22h30",
+      wednesday: "7h-22h30",
+      thursday: "7h-22h30",
+      friday: "7h-22h30",
+      saturday: "8h-22h30",
+      sunday: "8h-22h30"
+    }, // owner (club-correction form), 2026-12-08
     verified: true,
     verificationDate: "2025-10-13",
-    description: "Community-focused padel club in West Bethesda with 3 lighted outdoor synthetic turf courts, pro shop, lessons/clinics, social space, and food/beverage options. Temporarily closed; reopening at a new permanent home at 5455 Westbard Ave in late spring 2026. Book via Playtomic.",
+    description: "Community-focused padel club in West Bethesda with 3 lighted outdoor synthetic turf courts, pro shop, lessons/clinics, social space, and food/beverage options at its permanent home at 5455 Westbard Ave. Book via Playtomic.",
     courtSurface: "synthetic turf",
     pricingText: "$15-$20/hr per player; Membership from $100/month",
     socialArea: true,
