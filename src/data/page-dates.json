@@ -330,7 +330,7 @@
   "/courts/st-pete-athletic": "2026-09-29",
   "/courts/epic-athletic-club": "2026-08-04",
   "/courts/sh19": "2026-10-13",
-  "/courts/10by20-padel-wellington": "2026-10-19",
+  "/courts/padelco-wellington": "2026-12-14",
   "/courts/mondo-padel": "2026-08-04",
   "/courts/isleworth-golf-country-club": "2026-10-13",
   "/courts/lets-go-pickleball-padel": "2026-11-30",
@@ -488,11 +488,18 @@
   "/courts/open-gate-padel-club": "2026-12-07",
   "/courts/luxo-padel-club": "2026-12-07",
   "/courts/austin-country-club": "2026-12-07",
+  "/courts/long-point-social-club": "2026-12-14",
+  "/courts/faraway-sag-harbor": "2026-12-14",
+  "/courts/paradise-valley-country-club": "2026-12-14",
+  "/courts/pickle-juice-ventnor-heights": "2026-12-14",
+  "/courts/apex-padel-club": "2026-12-14",
+  "/courts/padel-up-costa-mesa": "2026-12-14",
+  "/courts/padel-mke-menomonee-valley": "2026-12-14",
   "__templates__": {
     "court": "2026-08-04",
     "state": "2026-10-31",
     "city": "2026-10-31",
     "padelNear": "2026-10-26"
   },
-  "__fallback__": "2026-12-10"
+  "__fallback__": "2026-12-14"
 }

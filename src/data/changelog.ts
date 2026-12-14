@@ -41,6 +41,22 @@ export interface ChangelogEntry {
 export const changelog: ChangelogEntry[] = [
   // ---------------------------------------------------------------- December 2026
   {
+    date: "2026-12-14",
+    type: "added",
+    title: "7 clubs added in seven states",
+    note: "Open now: Long Point Social Club in Houston with four padel courts, one padel court each at Faraway Sag Harbor and Pickle Juice Ventnor Heights, and the members' court at Paradise Valley Country Club. Coming soon: Apex Padel Club in Fort Washington with six indoor courts in early 2027, Padel MKE's second Milwaukee club in the Menomonee Valley, planned for January, and a five-court outdoor club Padel Up has applied to build in Costa Mesa.",
+    clubs: ["Long Point Social Club", "Faraway Sag Harbor", "Pickle Juice Ventnor Heights", "Paradise Valley Country Club", "Apex Padel Club", "Padel MKE Menomonee Valley", "Padel Up Costa Mesa"],
+    commit: "d1558b0",
+  },
+  {
+    date: "2026-12-14",
+    type: "updated",
+    title: "10by20 Padel Wellington is now PadelCo Wellington",
+    note: "The seven-court club at the Wellington Tennis Center now goes by PadelCo Wellington, with a new website, hours and resident discount. It is still coming soon, and its old page redirects to the new one.",
+    clubs: ["PadelCo Wellington"],
+    commit: "d1558b0",
+  },
+  {
     date: "2026-12-10",
     type: "updated",
     title: "Padel Social Bethesda: new hours and clinic price",
