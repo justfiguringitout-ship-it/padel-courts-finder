@@ -264,6 +264,8 @@ const nextConfig: NextConfig = {
       { source: '/maryland/silver-spring', destination: '/maryland', permanent: true },
       { source: '/missouri/grandview', destination: '/missouri', permanent: true },
       { source: '/100', destination: '/get-started/glossary', permanent: true },
+      // === Renames 2026-12-14 ===
+      { source: '/courts/10by20-padel-wellington', destination: '/courts/padelco-wellington', permanent: true },
     ];
   },
   async headers() {

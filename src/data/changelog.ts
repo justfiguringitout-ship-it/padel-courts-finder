@@ -280,7 +280,7 @@ export const changelog: ChangelogEntry[] = [
     type: "updated",
     title: "Padel Society is open, and six listings corrected",
     note: "Padel Society in Southeast Austin now takes public bookings on Playtomic with 6 indoor courts. Racket Social Club in Alpharetta now goes by Racket Social Club at Windward Lake. 10by20 Padel Wellington published its address. Padel Life & Soccer hours, the Legacy Padel booking link and map pin, and The ONE Padel Club and Padel Foundry websites were updated.",
-    clubs: ["Padel Society", "Racket Social Club at Windward Lake", "10by20 Padel Wellington", "Padel Life & Soccer", "Legacy Padel & Pickleball", "The ONE Padel Club", "Padel Foundry"],
+    clubs: ["Padel Society", "Racket Social Club at Windward Lake", "PadelCo Wellington", "Padel Life & Soccer", "Legacy Padel & Pickleball", "The ONE Padel Club", "Padel Foundry"],
     commit: "ad34ee7",
   },
   {
@@ -744,7 +744,7 @@ export const changelog: ChangelogEntry[] = [
     type: "updated",
     title: "Two clubs moved back to coming soon",
     note: "Primary sources showed they had not opened yet.",
-    clubs: ["Los Angeles Padel Club", "10by20 Padel Wellington"],
+    clubs: ["Los Angeles Padel Club", "PadelCo Wellington"],
     commit: "1a586be",
   },
   {
