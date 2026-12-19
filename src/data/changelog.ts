@@ -41,6 +41,14 @@ export interface ChangelogEntry {
 export const changelog: ChangelogEntry[] = [
   // ---------------------------------------------------------------- December 2026
   {
+    date: "2026-12-19",
+    type: "updated",
+    title: "Oakland Padel now opens in January 2027",
+    note: "The club's website now targets January 2027 for opening, a month later than before.",
+    clubs: ["Oakland Padel"],
+    commit: "0667469",
+  },
+  {
     date: "2026-12-14",
     type: "added",
     title: "7 clubs added in seven states",
