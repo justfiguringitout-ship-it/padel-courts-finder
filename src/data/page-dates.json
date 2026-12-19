@@ -418,7 +418,7 @@
   "/courts/maywood-racquets-club": "2026-10-13",
   "/courts/nc-state-university-club": "2026-10-13",
   "/courts/pops-padel": "2026-11-01",
-  "/courts/oakland-padel": "2026-11-30",
+  "/courts/oakland-padel": "2026-12-19",
   "/courts/boise-padel-club": "2026-11-01",
   "/courts/mouratoglou-tennis-center-noblesville": "2026-11-01",
   "/courts/swing-racquet-paddle": "2026-10-13",
@@ -501,5 +501,5 @@
     "city": "2026-10-31",
     "padelNear": "2026-10-26"
   },
-  "__fallback__": "2026-12-14"
+  "__fallback__": "2026-12-19"
 }
