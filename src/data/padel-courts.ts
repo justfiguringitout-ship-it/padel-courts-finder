@@ -13483,7 +13483,7 @@ export const padelCourts: PadelCourt[] = [
     zipCode: "94606",
     website: "https://oaklandpadel.com",
     reviewCount: 0,
-    description: "Oakland Padel is a new padel venue at 2102 Dennison Street near the Oakland waterfront and I-880, which says it is opening in December 2026. The club features three lighted outdoor courts on a fenced lot, with 24/7 player access via booking code. Across from the courts, approximately 3,000 square feet of indoor space includes a lounge, restrooms and work areas, with recovery and massage services planned. Designed as a welcoming place to play and connect, Oakland Padel brings the game closer to home for the East Bay community.",
+    description: "Oakland Padel is a new padel venue at 2102 Dennison Street near the Oakland waterfront and I-880, which says it is targeting a January 2027 opening. The club features three lighted outdoor courts on a fenced lot, with 24/7 player access via booking code. Across from the courts, approximately 3,000 square feet of indoor space includes a lounge, restrooms and work areas, with recovery and massage services planned. Designed as a welcoming place to play and connect, Oakland Padel brings the game closer to home for the East Bay community.",
     numberOfCourts: 3, // oaklandpadel.com "Three lighted outdoor courts", checked 2026-11-16
     courtType: "outdoor",
     outdoorCourts: 3,
@@ -13494,7 +13494,7 @@ export const padelCourts: PadelCourt[] = [
     socialArea: true,
     status: "coming_soon",
     verified: true, // owner-submitted via intake form 2026-10-10 (Rob Doebelin), checked against oaklandpadel.com 2026-10-13
-    verificationDate: "2026-10-13",
+    verificationDate: "2026-12-19", // oaklandpadel.com: "We're targeting January 2027"
   },
   {
     id: 501,
