@@ -2246,44 +2246,6 @@
    "checked": "2026-11-01"
   }
  },
- "124": {
-  "bookingUrl": {
-   "value": "https://playtomic.com/clubs/padel-world-play",
-   "platform": "Playtomic",
-   "source": "https://playtomic.com/clubs/padel-world-play",
-   "checked": "2026-11-01"
-  },
-  "openPlay": {
-   "value": true,
-   "note": "Social tournaments Thu and Fri 7:30pm, $25",
-   "source": "https://playtomic.com/clubs/padel-world-play",
-   "checked": "2026-11-01"
-  },
-  "lessons": {
-   "value": true,
-   "note": "$35 padel class",
-   "source": "https://playtomic.com/clubs/padel-world-play",
-   "checked": "2026-11-01"
-  },
-  "leagues": {
-   "value": true,
-   "note": "Weekly social tournaments, $25",
-   "source": "https://playtomic.com/clubs/padel-world-play",
-   "checked": "2026-11-01"
-  },
-  "parking": {
-   "value": true,
-   "note": "Free parking",
-   "source": "https://playtomic.com/clubs/padel-world-play",
-   "checked": "2026-11-01"
-  },
-  "lockers": {
-   "value": true,
-   "note": "Changing room and lockers",
-   "source": "https://playtomic.com/clubs/padel-world-play",
-   "checked": "2026-11-01"
-  }
- },
  "126": {
   "openPlay": {
    "value": true,
@@ -5820,11 +5782,6 @@
   }
  },
  "451": {
-  "openingDate": {
-   "value": "November 2026",
-   "source": "https://acepadel.com/denver",
-   "checked": "2026-11-01"
-  },
   "lockers": {
    "value": true,
    "source": "https://acepadel.com/denver",
@@ -6275,9 +6232,10 @@
  },
  "481": {
   "openingDate": {
-   "value": "Fall 2026",
+   "value": "January 30, 2027",
+   "note": "Instagram says February 2027",
    "source": "https://www.casadepadelhtx.com/",
-   "checked": "2026-11-16"
+   "checked": "2026-12-21"
   },
   "openPlay": {
    "value": true,
@@ -6696,9 +6654,9 @@
  },
  "501": {
   "openingDate": {
-   "value": "January 2027",
+   "value": "early 2027",
    "source": "https://www.boisepadelclub.com/",
-   "checked": "2026-11-01"
+   "checked": "2026-12-21"
   },
   "openPlay": {
    "value": true,
@@ -6880,12 +6838,6 @@
   }
  },
  "509": {
-  "openingDate": {
-   "value": "Fall 2026",
-   "note": "FAQ says opens this fall, exact date not set (2026 site)",
-   "source": "https://www.openplayppc.com/faq",
-   "checked": "2026-11-01"
-  },
   "openPlay": {
    "value": true,
    "note": "Social and leveled open plays free for padel members",
@@ -6911,9 +6863,9 @@
  },
  "510": {
   "openingDate": {
-   "value": "2026",
-   "source": "https://pdlsportsgroup.com/",
-   "checked": "2026-11-01"
+   "value": "March 2027",
+   "source": "https://www.instagram.com/pdlsportsgroup/p/Dg5ooBJlioy/",
+   "checked": "2026-12-21"
   },
   "lockers": {
    "value": true,
@@ -7436,13 +7388,6 @@
    "value": "https://book.moorestownpadel.com/book/MoorestownPadelClub",
    "source": "https://book.moorestownpadel.com/",
    "checked": "2026-11-05"
-  }
- },
- "491": {
-  "openingDate": {
-   "value": "November 2026",
-   "source": "https://acepadel.com/coconut-grove",
-   "checked": "2026-11-16"
   }
  },
  "546": {

@@ -3945,7 +3945,6 @@ export const padelCourts: PadelCourt[] = [
     {
     id: 124,
     name: "Padel World Play",
-    website: "https://playtomic.com/clubs/padel-world-play",
     address: "4544 Old Tampa Hwy",
     city: "Kissimmee",
     state: "FL",
@@ -3954,17 +3953,7 @@ export const padelCourts: PadelCourt[] = [
     phone: "(813) 599-7147",
     rating: 4.9,
     reviewCount: 10,
-    // hours: playtomic_profile https://playtomic.com/clubs/padel-world-play, checked 2026-10-09
-    openingHours: {
-      monday: "8h-23:30",
-      tuesday: "8h-23:30",
-      wednesday: "8h-23:30",
-      thursday: "8h-23:30",
-      friday: "8h-23:30",
-      saturday: "8h-22:30",
-      sunday: "8h-22:30",
-    },
-    description: "Padel World Play is a Latino-owned padel facility in Kissimmee, FL with 3 outdoor glass-walled courts and 1 indoor court on synthetic turf. It offers lessons for all levels, equipment rentals, tournaments, and amenities including a swimming pool, pro shop, changing rooms, and social areas.",
+    description: "Padel World Play is a Latino-owned padel facility in Kissimmee, FL with 3 outdoor glass-walled courts and 1 indoor court on synthetic turf. It offers lessons for all levels, equipment rentals, tournaments, and amenities including a swimming pool, pro shop, changing rooms, and social areas. Its online booking page was no longer available when we checked in December 2026 and we could not confirm current hours or bookings, so call before you go.",
     numberOfCourts: 5,
     courtType: "both",
     amenities: [
@@ -3977,15 +3966,12 @@ export const padelCourts: PadelCourt[] = [
       "wheelchair accessible",
     ],
     courtSurface: "Synthetic turf",
-    verified: true,
-    verificationDate: "2025-10-13",
-    instagram: "https://www.instagram.com/padelworldplay/",
+    verified: false,
     facebook: "https://www.facebook.com/padel.wold.play.kissimmee/",
     membersOnly: false,
     socialArea: true,
     foodAndDrink: true,
     positiveReviewThemes: "friendly staff, good coaching, clean facilities, community events",
-    pricingText: "Hourly $20–$40/court; lessons $35",
     status: 'open',
     ogImageUrl: "/images/courts/padel-world-play.jpg",
   },
@@ -6472,7 +6458,7 @@ export const padelCourts: PadelCourt[] = [
       saturday: "9h-21h",
       sunday: "9h-21h",
     },
-    description: "PADELHUB is Boston's premier indoor padel club located in the Seaport-Southie area, featuring 6 indoor padel courts with over 35-foot ceilings, an Adidas pro-shop, locker rooms, showers, and complimentary parking for members. It offers lessons, programs for all levels, social spaces, and is open to the public with court bookings available via app. Features six indoor padel courts with 35-plus-foot ceilings, an Adidas pro shop, and 45 complimentary parking spots.",
+    description: "PADELHUB is an indoor padel club located in the Seaport-Southie area, featuring 6 indoor padel courts with over 35-foot ceilings, an Adidas pro-shop, locker rooms, showers, and complimentary parking for members. It offers lessons, programs for all levels, social spaces, and is open to the public with court bookings available via app. Features six indoor padel courts with 35-plus-foot ceilings, an Adidas pro shop, and 45 complimentary parking spots. In December 2026 Padel Haus announced an agreement to buy the club and plans to rename it Padel Haus Boston in summer 2027. It keeps its name and booking system for now.",
     numberOfCourts: 6,
     courtType: "indoor",
     amenities: [
@@ -8729,7 +8715,7 @@ export const padelCourts: PadelCourt[] = [
       saturday: "7h-23h",
       sunday: "7h-23h",
     },
-    description: "Miami's first covered rooftop luxury padel club with 7 courts, Pilates studio, gym, sauna, cold plunge, pro shop, and F&B options like organic kitchen and bar above the Aventura skyline. The club says it opens soon, and Playtomic shows public court times and clinics from December 10, 2026.",
+    description: "Icon Padel Club is a covered rooftop padel club in Aventura with seven courts, a Pilates studio, gym, sauna, cold plunge and pro shop. It opened its doors on December 10, 2026 with a pre-opening season of clinics and community classes, and courts can be booked on Playtomic without a membership.",
     numberOfCourts: 7,
     courtType: "outdoor",
     outdoorCourts: 7,
@@ -8753,9 +8739,9 @@ export const padelCourts: PadelCourt[] = [
     bookingUrl: "https://playtomic.com/clubs/icon-padel",
     pricingText: "Non-member court rental: $200/90 min, per court. Source: Playtomic, Dec 2026",
     courtSurface: "Synthetic turf (artificial grass)",
-    status: "coming_soon",
-    verified: true, // iconpadelclub.com ("opens soon", 18847 NE 29th Ave, daily 7-23) and Playtomic icon-padel (7 roofed outdoor courts, first public slots Dec 10, $200/90 min); checked 2026-12-07
-    verificationDate: "2026-12-07",
+    status: "open",
+    verified: true, // Instagram 2026-12-10 and 2026-12-12 (doors open, pre-opening season), 2026-12-19 (first tournament), Playtomic live slots Dec 22 at $200/90 min; checked 2026-12-21
+    verificationDate: "2026-12-21",
     ogImageUrl: "/images/courts/icon-padel-club.jpg",
   },
   {
@@ -10460,7 +10446,7 @@ export const padelCourts: PadelCourt[] = [
       saturday: "7:30h-22h",
       sunday: "7:30h-19h",
     },
-    description: "PadelCo Wellington, first announced as 10by20 Padel Wellington, is a padel club being built inside the Wellington Tennis Center with seven courts. The club's site still says it opens this fall and is selling founding memberships, and its Playtomic page has no courts bookable yet. Verified Wellington residents get at least 15% off court time, and the club plans lessons, an academy and social events.",
+    description: "PadelCo Wellington, first announced as 10by20 Padel Wellington, is a padel club being built inside the Wellington Tennis Center with seven courts. The club's site still says it opens in fall 2026, no opening has been announced, and it is selling founding memberships, and its Playtomic page has no courts bookable yet. Verified Wellington residents get at least 15% off court time, and the club plans lessons, an academy and social events.",
     numberOfCourts: 7,
     courtType: "outdoor",
     amenities: [
@@ -10477,12 +10463,12 @@ export const padelCourts: PadelCourt[] = [
     membersOnly: false,
     socialArea: true,
     foodAndDrink: true,
-    pricingText: "Verified Wellington residents and club members get at least 15% off court time. Source: wellington.padelcompany.us, Dec 2026",
+    pricingText: "Planned non-member court rental from January 2027: $85/hour, $130/90 min, $175/2 hours, per court. Source: wellington.padelcompany.us, Dec 2026",
     phone: "305-540-5719",
     courtSurface: "Synthetic turf (artificial grass)",
     status: "coming_soon",
-    verified: true, // wellington.padelcompany.us (7 courts at Wellington Tennis Center, 3100 Lyons Rd, hours, "opening this fall"), Playtomic padelco with no courts set up; 10by20.com page now empty; checked 2026-12-14
-    verificationDate: "2026-12-14",
+    verified: true, // wellington.padelcompany.us (rates, hours, opening this fall), Playtomic padelco with no courts set up; checked 2026-12-21
+    verificationDate: "2026-12-21",
     featured: false,
   },
   {
@@ -12349,7 +12335,7 @@ export const padelCourts: PadelCourt[] = [
     website: "https://acepadel.com/denver",
     rating: 0,
     reviewCount: 0,
-    description: "Ace Padel Denver is converting the former Great Divide Brewing taproom in the RiNo district into a padel club with seven courts, five indoor and two outdoor. It is the Miami-based operator's second US location. The club site says it opens in early December 2026, and guests will pay $40 per 90-minute session once bookings open on Playtomic.",
+    description: "Ace Padel Denver is a padel club in the former Great Divide Brewing taproom in the RiNo district, with seven courts, five indoor and two outdoor. It is the Miami-based operator's second US location. The club's site says it is now open, and guests can book a court on Playtomic without a membership.",
     numberOfCourts: 7,
     courtSurface: "Synthetic turf (artificial grass)",
     courtType: "both",
@@ -12358,9 +12344,20 @@ export const padelCourts: PadelCourt[] = [
     coordinates: { lat: 39.77039, lng: -104.97905 }, // US Census geocoder 2026-10-13
     membersOnly: false,
     bookingUrl: "https://playtomic.com/clubs/ace-padel-denver",
-    verificationDate: "2026-11-30", // acepadel.com/denver ("Opening November 2026", 5 indoor + 2 outdoor, $40 guest session) checked 2026-11-23
-    status: "coming_soon",
-    verified: false,
+    verificationDate: "2026-12-21",
+    status: "open",
+    verified: true, // acepadel.com/denver (now open, 5 indoor + 2 outdoor, daily 7-22, $40 guest session), Playtomic live slots Dec 22, player reviews on Google; checked 2026-12-21
+    phone: "(305) 849-6011",
+    openingHours: {
+      monday: "7h-22h",
+      tuesday: "7h-22h",
+      wednesday: "7h-22h",
+      thursday: "7h-22h",
+      friday: "7h-22h",
+      saturday: "7h-22h",
+      sunday: "7h-22h",
+    },
+    pricingText: "Non-member court rental: $160/90 min, per court ($40 per person). Source: Playtomic and acepadel.com, Dec 2026",
   },
   {
     id: 452,
@@ -12700,7 +12697,7 @@ export const padelCourts: PadelCourt[] = [
     website: "https://www.padel.haus",
     rating: 0,
     reviewCount: 0,
-    description: "Padel Haus Dallas is the operator's announced seventh club and its first in Texas, planned for 1500 Dragon Street in the Dallas Design District with six indoor courts. The Dallas Morning News reported the plans in October 2025, and the opening is expected in late 2026. The club has not published an opening date yet.",
+    description: "Padel Haus Dallas is the operator's announced seventh club and its first in Texas, planned for 1500 Dragon Street in the Dallas Design District with six indoor courts. The Dallas Morning News reported the plans in October 2025. We found no evidence that it has opened, and the operator has not published a current opening date.",
     numberOfCourts: 6,
     courtType: "indoor",
     indoorCourts: 6,
@@ -12711,7 +12708,7 @@ export const padelCourts: PadelCourt[] = [
     membersOnly: false,
     status: "coming_soon",
     verified: false,
-    verificationDate: "2026-09-29",
+    verificationDate: "2026-12-21",
   },
   {
     id: 468,
@@ -12986,7 +12983,7 @@ export const padelCourts: PadelCourt[] = [
     website: "https://www.casadepadelhtx.com",
     rating: 0,
     reviewCount: 0,
-    description: "Casa de Padel HTX is a padel club near downtown Houston with indoor and covered outdoor courts and round-the-clock access. Its Playtomic page lists three courts, two indoor and one roofed outdoor. The club sells memberships and says it opens in late 2026: its website says fall and its Instagram says winter.",
+    description: "Casa de Padel HTX is a padel club near downtown Houston with indoor and covered outdoor courts and round-the-clock access. Its Playtomic page lists three courts, two indoor and one roofed outdoor. The club is selling memberships. Its website now gives an opening date of January 30, 2027, while its Instagram says February 2027.",
     numberOfCourts: 3,
     courtType: "both",
     indoorCourts: 2,
@@ -12998,8 +12995,9 @@ export const padelCourts: PadelCourt[] = [
     membersOnly: false,
     coordinates: { lat: 29.77734, lng: -95.376 }, // US Census geocoder 2026-11-23 (was about 600 m off)
     status: "coming_soon",
-    verified: true, // Playtomic casa-de-padel-htx (3 courts, COMING SOON), casadepadelhtx.com ("Opening Fall 2026"), checked 2026-11-23
-    verificationDate: "2026-11-23",
+    verified: true, // casadepadelhtx.com (opening January 30, 2027), Instagram bio (February 2027), Playtomic still COMING SOON; checked 2026-12-21
+    verificationDate: "2026-12-21",
+    pricingText: "Planned non-member court time: $16 per person off-peak and $24 per person at peak for 90 min. Source: casadepadelhtx.com, Dec 2026",
   },
   {
     id: 482,
@@ -13154,17 +13152,15 @@ export const padelCourts: PadelCourt[] = [
     website: "https://www.thearenaclubtn.com",
     instagram: "@thearenaclubtn",
     reviewCount: 0,
-    description: "The Arena Club is a members-only athletic and social club under construction at 1804 Chestnut St on Chattanooga's Southside. Its plans include two padel courts and 12 pickleball courts in a temperature-controlled facility, plus a fitness floor, outdoor pool, golf simulator, recovery spa and restaurant. Padel and some pickleball programming may carry fees on top of membership.",
+    description: "The Arena Club is a members-only athletic and social club at 1804 Chestnut St on Chattanooga's Southside, with two padel courts and 12 indoor pickleball courts, plus a fitness floor, outdoor pool, golf simulator, recovery spa and restaurant. It is in a soft opening with shorter hours, and the grand opening is January 2, 2027. The club's December post lists the padel courts as outdoor, while its website describes them as part of a temperature-controlled facility. Padel and some pickleball programming may carry fees on top of membership.",
     numberOfCourts: 2,
-    courtType: "indoor",
-    indoorCourts: 2,
-    outdoorCourts: 0,
     amenities: ["12 indoor pickleball courts", "two-level fitness floor", "group fitness studios", "outdoor pool and hot tub", "golf simulator", "steam and sauna", "recovery spa and physical therapy", "KidzZone childcare", "cafe and The G.O.A.T restaurant", "luxury locker rooms", "pro shop", "event spaces"],
     membersOnly: true,
     coordinates: { lat: 35.0364, lng: -85.31443 }, // US Census geocoder 2026-10-13
-    status: "coming_soon",
-    verified: true, // fact-checked 2026-10-13 against the club's own site, booking page and posts
-    verificationDate: "2026-10-13",
+    status: "open",
+    verified: true, // Instagram 2026-12-15 (padel courts open from Dec 18, grand opening Jan 2) and 2026-12-20 (courts open), thearenaclubtn.com; regular hours start after the soft opening; checked 2026-12-21
+    verificationDate: "2026-12-21",
+    phone: "(423) 498-2539",
   },
   {
     id: 489,
@@ -13248,18 +13244,19 @@ export const padelCourts: PadelCourt[] = [
       saturday: "6:30-22:30",
       sunday: "6:30-22:30",
     },
-    description: "ACE Padel Coconut Grove at 3805 Grand Ave is the operator's first US club, and its own page now says it has opened for members. It has five outdoor courts, four of them under a canopy, plus a clubhouse with locker rooms, a pro shop, sauna, cold plunge and food and beverage. Its Playtomic page says the club is for members only, and founding memberships are by invitation.",
+    description: "ACE Padel Coconut Grove at 3805 Grand Ave is the operator's first US club, open since December 2026. It has five outdoor courts, four of them under a canopy, plus a clubhouse with locker rooms, a pro shop, sauna, cold plunge and food and beverage. Membership is the main way to play. Non-members can book a limited set of daytime hours on Playtomic.",
     numberOfCourts: 5,
     courtType: "outdoor",
     indoorCourts: 0,
     outdoorCourts: 5,
     amenities: ["4 courts under a canopy", "clubhouse", "pro shop", "Swedish candy lounge", "luxury locker rooms", "sauna and cold plunge", "member lounge", "patio", "food and beverage"],
-    pricingText: "Members (May 2026): 90-minute booking $35 per person ($140 per court). Non-member rates not announced",
-    membersOnly: true,
+    pricingText: "Non-member court rental: $200/90 min, per court ($50 per person), limited hours. Source: Playtomic and Coconut Grove Spotlight, Dec 2026",
+    membersOnly: false,
     coordinates: { lat: 25.72765, lng: -80.25469 }, // US Census geocoder 2026-10-13
     status: "open",
-    verified: true, // acepadel.com/coconut-grove ("Opened for members"), Playtomic ace-padel-miami: court slots Dec 8, clinics Dec 7, Americanos Dec 13/20/27, daily 6:30-22:30; checked 2026-12-07
-    verificationDate: "2026-12-07",
+    verified: true, // Coconut Grove Spotlight 2026-12-14 (non-members $50 per person for 90 min at certain times, official opening Dec 16), Playtomic ace-padel-miami public slots Dec 22 at $200/90 min; checked 2026-12-21
+    verificationDate: "2026-12-21",
+    phone: "(305) 849-5460",
   },
   {
     id: 492,
@@ -13505,7 +13502,7 @@ export const padelCourts: PadelCourt[] = [
     zipCode: "83642",
     website: "https://www.boisepadelclub.com",
     reviewCount: 0,
-    description: "Boise Padel Club is an indoor padel club planned for East Watertower Street in Meridian, serving Boise and the Treasure Valley. The club plans four indoor courts, a social lounge, a pro shop, coaching, clinics, open play and tournaments. It says it opens in January 2027.",
+    description: "Boise Padel Club is an indoor padel club planned for East Watertower Street in Meridian, serving Boise and the Treasure Valley. The club plans four indoor courts, a social lounge, a pro shop, coaching, clinics, open play and tournaments. It is under construction, and the club says it is aiming to open in early 2027.",
     numberOfCourts: 4,
     courtType: "indoor",
     indoorCourts: 4,
@@ -13516,8 +13513,8 @@ export const padelCourts: PadelCourt[] = [
     membersOnly: false,
     socialArea: true,
     status: "coming_soon",
-    verified: true, // boisepadelclub.com (address, 4 indoor courts, January 2027), checked 2026-10-13
-    verificationDate: "2026-10-13",
+    verified: true, // boisepadelclub.com (under construction, targeting early 2027, 4 indoor courts); checked 2026-12-21
+    verificationDate: "2026-12-21",
   },
   {
     id: 502,
@@ -13528,16 +13525,16 @@ export const padelCourts: PadelCourt[] = [
     zipCode: "46060",
     website: "https://www.mouratoglou.com/en/international/noblesville-indiana/padel/",
     reviewCount: 0,
-    description: "Mouratoglou Tennis Center Noblesville on Olio Road includes M Padel Noblesville, with six indoor padel courts alongside six indoor tennis courts and two pickleball courts. Court rental, private and group lessons, clinics and camps are planned, with memberships for tennis, padel or both. The center is listed as coming soon and has not published an opening date.",
+    description: "Mouratoglou Tennis Center Noblesville on Olio Road includes M Padel Noblesville, with six indoor padel courts alongside six indoor tennis courts and two pickleball courts. Court rental, private and group lessons, clinics and camps are planned, with memberships for tennis, padel or both. The club says its grand opening is in January 2027, after local press had reported December dates.",
     numberOfCourts: 6,
     courtType: "indoor",
     indoorCourts: 6,
     coordinates: { lat: 39.99973, lng: -85.91912 }, // US Census geocoder 2026-10-13
-    instagram: "https://www.instagram.com/mouratogloutenniscenters/",
     membersOnly: false,
     status: "coming_soon",
-    verified: true, // mouratoglou.com Noblesville pages (6 indoor padel courts) and mouratogloupadel.com ("coming soon"), checked 2026-10-13
-    verificationDate: "2026-10-13",
+    verified: true, // club reply on its Google listing (grand opening January 2027), mouratogloupadel.com/clubs (coming soon, 6 indoor courts); checked 2026-12-21
+    verificationDate: "2026-12-21",
+    phone: "(463) 310-7363",
   },
   {
     id: 503,
@@ -13560,24 +13557,24 @@ export const padelCourts: PadelCourt[] = [
   {
     id: 504,
     name: "EVO Padel",
-    address: "",
+    address: "3955 W Sunset Rd",
     city: "Las Vegas",
     state: "NV",
-    zipCode: "",
+    zipCode: "89118",
     website: "https://evopadel.com/",
-    email: "info@evopadel.com",
+    email: "inquiry@evopadel.com",
     instagram: "@evopadelclub",
     reviewCount: 0,
-    description: "EVO Padel is an indoor padel club being built in Las Vegas, planned around 8 indoor courts: seven doubles and one singles. Alongside padel it plans fitness and Pilates classes, a cold plunge, an infrared sauna, a bar and lounge and coworking space. The club has not announced its address or an opening date yet.",
+    description: "EVO Padel is an indoor padel club planned for a warehouse at 3955 W Sunset Rd in Las Vegas, with eight indoor courts: seven doubles and one singles. Alongside padel it plans fitness and Pilates classes, a cold plunge, an infrared sauna, a bar and lounge and coworking space. Construction is due to start in January 2027. The club plans a soft opening for founding members in May and a grand opening in June 2027.",
     numberOfCourts: 8,
     hasSinglesCourts: true,
     courtType: "indoor",
     indoorCourts: 8,
     amenities: ["cold plunge", "infrared sauna", "fitness and Pilates classes", "bar and lounge", "coworking space"],
-    coordinates: { lat: 36.1699, lng: -115.1398 }, // approximate: Las Vegas city center until the club announces its address
+    coordinates: { lat: 36.07169, lng: -115.19279 },
     status: "coming_soon",
-    verified: false,
-    verificationDate: "2026-11-30",
+    verified: true, // evopadel.com/news 2026-12-16 (address, 10-year lease, 8 indoor courts, construction January, grand opening June 2027); pin from US Census geocoder; checked 2026-12-21
+    verificationDate: "2026-12-21",
     ownerConfirmedDate: "2026-10-15", // owner submitted the intake form (Giovanni Letellier)
   },
   {
@@ -13687,7 +13684,7 @@ export const padelCourts: PadelCourt[] = [
     zipCode: "01748",
     website: "https://openplayppc.com",
     reviewCount: 0,
-    description: "Open Play Pickleball and Padel Club is being built on East Main Street in Hopkinton with two indoor and six seasonal outdoor padel courts, plus indoor and outdoor pickleball courts. Play runs on an all-inclusive membership with free court reservations and open play, and the club says non-member booking will open in its app. Its site says it opens this fall, with the exact date to come.",
+    description: "Open Play Pickleball and Padel Club is being built on East Main Street in Hopkinton with two indoor and six seasonal outdoor padel courts, plus indoor and outdoor pickleball courts. Play runs on an all-inclusive membership with free court reservations and open play, and the club says non-member booking will open in its app. On December 17, 2026 the club said it was waiting on final checks for its certificate of occupancy and had no firm opening date.",
     numberOfCourts: 8,
     courtType: "both",
     indoorCourts: 2,
@@ -13697,10 +13694,10 @@ export const padelCourts: PadelCourt[] = [
     instagram: "https://www.instagram.com/openplayppc/",
     facebook: "https://www.facebook.com/people/Open-Play-Pickleball-and-Padel-Club/61556090859954/",
     membersOnly: false,
-    pricingText: "Padel membership $199/month on a yearly plan. Source: openplayppc.com, Oct 2026",
+    pricingText: "Padel membership $199/month on a yearly plan. Planned non-member court rental: $120/hour, per court. Source: openplayppc.com, Dec 2026",
     status: "coming_soon",
-    verified: true, // openplayppc.com (address, 2 indoor + 6 seasonal outdoor padel courts, founding memberships), checked 2026-10-19
-    verificationDate: "2026-11-30",
+    verified: true, // Instagram 2026-12-17 (no firm date, certificate of occupancy pending), openplayppc.com; checked 2026-12-21
+    verificationDate: "2026-12-21",
   },
   {
     id: 510,
@@ -13711,7 +13708,7 @@ export const padelCourts: PadelCourt[] = [
     zipCode: "78249",
     website: "https://pdlsportsgroup.com",
     reviewCount: 0,
-    description: "PDL Sports & Social Club is a padel and pickleball club under construction at 13735 I-10 on San Antonio's Northwest Side. Plans call for 10 padel courts and 6 pickleball courts, the Pala Grill restaurant, the Vibora Sports Bar, a rooftop event space, a recovery lounge and showers. The club's site says it is opening soon and gives no date.",
+    description: "PDL Sports & Social Club is a padel and pickleball club under construction at 13735 I-10 on San Antonio's Northwest Side. Plans call for 10 padel courts and 6 pickleball courts, a restaurant, the Vibora Sports Bar, a rooftop event space, a recovery lounge and showers. In a December 2026 Instagram post the club said it is aiming to open in March 2027.",
     numberOfCourts: 10,
     amenities: ["pickleball courts", "restaurant", "sports bar", "rooftop event space", "recovery lounge", "showers", "changing rooms"],
     coordinates: { lat: 29.57695, lng: -98.59386 }, // Bexar County parcels owned by IH10 UTSA Holdings LLC (TDLR TABS2026006871 owner); Census and Nominatim fail on this address, 2026-10-26
@@ -13721,8 +13718,8 @@ export const padelCourts: PadelCourt[] = [
     foodAndDrink: true,
     socialArea: true,
     status: "coming_soon",
-    verified: true, // pdlsportsgroup.com (address, 10 padel courts, "Opening 2026") and TDLR TABS2026006871 "PDL Club", checked 2026-10-26
-    verificationDate: "2026-11-30",
+    verified: true, // Instagram 2026-12-13 (March 2027 opening), pdlsportsgroup.com (opening soon); checked 2026-12-21
+    verificationDate: "2026-12-21",
   },
   {
     id: 511,
@@ -14559,7 +14556,7 @@ export const padelCourts: PadelCourt[] = [
       saturday: "8h-19h",
       sunday: "8h-17h",
     },
-    description: "Proximo Padel Goose Island is the Chicago operator's second club, at 1060 W Division St. The club says it opens on December 14, 2026, with booking for non-members from December 7, and has seven panoramic indoor padel courts and a singles court under ceilings over 25 feet, plus a lounge, smoothie bar and pro shop.",
+    description: "Proximo Padel Goose Island is the Chicago operator's second club, at 1060 W Division St, with seven panoramic indoor padel courts and a singles court under ceilings over 25 feet, plus a lounge, smoothie bar and pro shop. The first intro sessions have been held while work finishes, and the club's booking page shows regular court times from December 28, 2026.",
     numberOfCourts: 8,
     courtType: "indoor",
     indoorCourts: 8,
@@ -14568,10 +14565,10 @@ export const padelCourts: PadelCourt[] = [
     chainName: "Proximo Padel",
     locationName: "Goose Island",
     membersOnly: false,
-    pricingText: "Development clinic: $64 per person for 90 min (non-member), $48 for members. Court rental prices are not published. Source: proximopadel.com/memberships, Nov 2026",
+    pricingText: "Non-member court time: $26 per person for 60 min, $31 per person for 60 min at prime time, before tax. Open play $42 per person for 90 min. Source: proximopadel.com/memberships, Dec 2026",
     status: "coming_soon",
-    verified: true, // proximopadel.com/goose-island-chicago ("Opening December 14th", booking opens Dec 7, hours from opening day, 7 padel courts plus a singles court), checked 2026-12-07
-    verificationDate: "2026-12-07",
+    verified: true, // goose.proximopadel.com/book (full days bookable from Dec 28), proximopadel.com/memberships (prices), Instagram 2026-12-14 (Intro and Play); checked 2026-12-21
+    verificationDate: "2026-12-21",
   },
   {
     id: 544,
@@ -14678,30 +14675,6 @@ export const padelCourts: PadelCourt[] = [
     status: "open",
     verified: true, // club release on radlwire.com (grand opening Nov 5, open to members and guests), WINK News 2026-11-06, News-Press 2026-11-20, checked 2026-11-30
     verificationDate: "2026-11-30",
-  },
-  {
-    id: 549,
-    name: "M Padel Minneapolis",
-    address: "651 Douglas Dr N",
-    city: "Golden Valley",
-    state: "MN",
-    zipCode: "55422",
-    email: "contact@mpadel.com",
-    website: "https://mouratogloupadel.com/clubs/usa/minneapolis/",
-    reviewCount: 0,
-    description: "M Padel Minneapolis is a Mouratoglou padel club planned for the Golden Valley Business Center on Douglas Drive, just west of Minneapolis. The club lists seven indoor padel courts, locker rooms with showers, a pro shop and racket rental. No opening date has been published.",
-    numberOfCourts: 7,
-    courtType: "indoor",
-    indoorCourts: 7,
-    amenities: ["locker rooms", "showers", "pro shop", "racket rental", "parking"],
-    coordinates: { lat: 44.98602, lng: -93.36031 }, // US Census geocoder 2026-11-23
-    instagram: "https://www.instagram.com/mouratoglou_padel/",
-    chainName: "M Padel",
-    locationName: "Minneapolis",
-    rentalAvailable: true,
-    status: "coming_soon",
-    verified: true, // mouratogloupadel.com/clubs/usa/minneapolis (address, "7 premium indoor padel courts"), checked 2026-11-23
-    verificationDate: "2026-11-23",
   },
   {
     id: 550,
@@ -15011,7 +14984,7 @@ export const padelCourts: PadelCourt[] = [
   {
     id: 562,
     name: "Unico Club Weston",
-    address: "2955 W Corporate Lakes Blvd",
+    address: "2955 W Corporate Lakes Blvd, Suite 200",
     city: "Weston",
     state: "FL",
     zipCode: "33331",
@@ -15019,7 +14992,7 @@ export const padelCourts: PadelCourt[] = [
     website: "https://www.unico.club",
     bookingUrl: "https://playtomic.com/clubs/unico",
     reviewCount: 0,
-    description: "Unico Club Weston is an indoor club planned with nine panoramic padel courts and six pickleball courts, plus a gym, coworking space, cafe and pro shop. It was installing its courts in November 2026 and is selling pre-opening memberships. No opening date has been published.",
+    description: "Unico Club Weston is an indoor club with nine panoramic padel courts and six pickleball courts, plus a gym, coworking space, cafe and pro shop. It opened to the public in December 2026, and anyone can book a court on Playtomic without a membership.",
     numberOfCourts: 9,
     courtType: "indoor",
     indoorCourts: 9,
@@ -15028,10 +15001,19 @@ export const padelCourts: PadelCourt[] = [
     instagram: "https://www.instagram.com/unicoclubweston/",
     membersOnly: false,
     foodAndDrink: true,
-    pricingText: "Memberships $179 and $299 a month. Source: unico.club, Nov 2026",
-    status: "coming_soon",
-    verified: true, // unico.club (pre-opening), Playtomic unico ("Coming Soon", 9 padel), Instagram 2026-11-17 ("Court No. 001"), checked 2026-11-30
-    verificationDate: "2026-11-30",
+    pricingText: "Non-member court rental: $160/90 min, per court. Source: Playtomic, Dec 2026. Padel membership $299 a month. Source: unico.club, Dec 2026",
+    status: "open",
+    verified: true, // Instagram 2026-12-20 (doors open, book on Playtomic), Playtomic unico live slots Dec 22-26, unico.club hours; checked 2026-12-21
+    verificationDate: "2026-12-21",
+    openingHours: {
+      monday: "7h-23:30",
+      tuesday: "7h-23:30",
+      wednesday: "7h-23:30",
+      thursday: "7h-23:30",
+      friday: "7h-23:30",
+      saturday: "8h-20h",
+      sunday: "8h-20h",
+    },
   },
   {
     id: 563,
@@ -15359,6 +15341,139 @@ export const padelCourts: PadelCourt[] = [
     status: "coming_soon",
     verified: true, // Urban Milwaukee 2026-12-08 (permit, 4 indoor courts, former skate park), BizTimes 2026-12-07 and Milwaukee Magazine 2026-12-11 (2215 W Mt. Vernon Ave, January opening); checked 2026-12-14
     verificationDate: "2026-12-14",
+  },
+  {
+    id: 578,
+    name: "Ultra Club Midtown",
+    address: "3055 N Miami Ave",
+    city: "Miami",
+    state: "FL",
+    zipCode: "33127",
+    website: "https://ultraclubmidtown.com",
+    reviewCount: 0,
+    description: "Ultra Club Midtown is an outdoor padel club that Ultra Padel is building at the Midtown Park development in Miami, with 10 padel courts. It broke ground in December 2026 and is due to open in the first quarter of 2027. It is a temporary club on land set aside for a later phase of the project, and a smaller permanent club is planned there too. Ultra also runs clubs in Magic City and Aventura.",
+    numberOfCourts: 10,
+    courtType: "outdoor",
+    outdoorCourts: 10,
+    coordinates: { lat: 25.805522, lng: -80.195105 }, // US Census geocoder 2026-12-21
+    instagram: "https://www.instagram.com/ultraclub.midtown/",
+    chainName: "Ultra Padel Club",
+    locationName: "Midtown",
+    status: "coming_soon",
+    verified: true, // ultraclubmidtown.com (10 padel courts), citybiz 2026-12-09 and traded.co 2026-12-11 (groundbreaking, 3055 N Miami Ave, Q1 2027); checked 2026-12-21
+    verificationDate: "2026-12-21",
+  },
+  {
+    id: 579,
+    name: "The Seattle Padel Club",
+    address: "2300 26th Ave S",
+    city: "Seattle",
+    state: "WA",
+    zipCode: "98144",
+    website: "https://theseattlepadelclub.com",
+    reviewCount: 0,
+    description: "The Seattle Padel Club is an indoor padel club being built next to its sister club, Sideout Tsunami Pickleball Center, on 26th Avenue South in Seattle. It plans five padel courts, six pickleball courts, golf simulators and lounges. The club says work is under way and estimates it will open in spring 2027. The address shown is Sideout Tsunami's.",
+    numberOfCourts: 5,
+    courtType: "indoor",
+    indoorCourts: 5,
+    amenities: ["pickleball courts", "golf simulators", "lounges"],
+    coordinates: { lat: 47.582027, lng: -122.298536 }, // Nominatim, Sideout Tsunami, 2026-12-21
+    status: "coming_soon",
+    verified: true, // theseattlepadelclub.com (5 courts, indoor, at Sideout Tsunami, spring 2027), sideouttsunami.com (address); checked 2026-12-21
+    verificationDate: "2026-12-21",
+  },
+  {
+    id: 580,
+    name: "Spark Padel Club",
+    address: "733 Pleasant Hill Rd",
+    city: "Lilburn",
+    state: "GA",
+    zipCode: "30047",
+    bookingUrl: "https://smashpadelclubus.playbypoint.com",
+    reviewCount: 0,
+    description: "Spark Padel Club is a padel club at Plaza Las Americas in Lilburn, northeast of Atlanta. Atlanta Magazine reported that it opened in September 2026 with four courts, three covered and one outdoor. Courts can be booked online, and the club runs weekly clinics by skill level, sells memberships with priority booking and has a pro shop.",
+    numberOfCourts: 4,
+    amenities: ["pro shop"],
+    coordinates: { lat: 33.918081, lng: -84.113752 }, // US Census geocoder 2026-12-21
+    membersOnly: false,
+    status: "open",
+    verified: false, // Atlanta Magazine, December 2026 issue (opened September, 3 covered + 1 outdoor); street address matched only in listings and the landlord page seen 2026-12-14; club site offline 2026-12-21
+    verificationDate: "2026-12-21",
+  },
+  {
+    id: 581,
+    name: "Rush Racquet & Social Club",
+    address: "10037 Menchaca Rd",
+    city: "Austin",
+    state: "TX",
+    zipCode: "78748",
+    phone: "(737) 409-0430",
+    website: "https://www.rush.club",
+    reviewCount: 0,
+    description: "Rush Racquet & Social Club in South Austin is open for pickleball and is adding padel. The club's plan shows seven padel courts in its next phase, with estimated completion in early 2027, and another ten padel courts, six covered outdoor and four indoor, in a later phase due in late 2027. There is no padel to play there yet.",
+    numberOfCourts: 7,
+    amenities: ["pickleball courts"],
+    coordinates: { lat: 30.171742, lng: -97.824331 }, // US Census geocoder 2026-12-21
+    instagram: "https://www.instagram.com/rush_atx/",
+    membersOnly: false,
+    status: "coming_soon",
+    verified: true, // rush.club/reserve (7 padel courts in phases 3 and 4, early 2027; 10 more in phase 5), rush.club/membership (open to all after grand opening); checked 2026-12-21
+    verificationDate: "2026-12-21",
+  },
+  {
+    id: 582,
+    name: "Studio Arenna Fort Worth",
+    address: "6440 Davis Blvd",
+    city: "North Richland Hills",
+    state: "TX",
+    zipCode: "76182",
+    email: "info@studioarenna.com",
+    website: "https://www.studioarenna.com/fort-worth",
+    reviewCount: 0,
+    description: "Studio Arenna Fort Worth is an indoor padel club planned for The Railyard Crossing on Davis Boulevard in North Richland Hills. A January 2026 announcement described an 18,000 square foot building made for the club. The club's site says it is coming soon and has not published a court count or an opening date.",
+    courtType: "indoor",
+    coordinates: { lat: 32.86433, lng: -97.208623 }, // US Census geocoder 2026-12-21
+    chainName: "Studio Arenna",
+    locationName: "Fort Worth",
+    status: "coming_soon",
+    verified: true, // studioarenna.com/fort-worth (coming soon, indoor, court count TBD), Waypoint lease announcement 2026-01-28 (18,000 sq ft, 6440 Davis Blvd); checked 2026-12-21
+    verificationDate: "2026-12-21",
+  },
+  {
+    id: 583,
+    name: "South Beach Racquet Club",
+    address: "230 S Sea Pines Dr",
+    city: "Hilton Head Island",
+    state: "SC",
+    zipCode: "29928",
+    phone: "(843) 671-2215",
+    reviewCount: 0,
+    description: "South Beach Racquet Club in Sea Pines is a tennis and pickleball club that added one padel court in summer 2026. The Island Packet reported that it was due to open on August 1 to anyone who wants to try it. The court sits on a former tennis court and was announced as a temporary installation of at least six months, so call to check that it is still up.",
+    numberOfCourts: 1,
+    amenities: ["tennis courts", "pickleball courts"],
+    coordinates: { lat: 32.115106, lng: -80.82585 }, // Nominatim 2026-12-21 (Census matches North Sea Pines Dr by mistake)
+    membersOnly: false,
+    status: "open",
+    verified: false, // Island Packet 2026-07-29 (one court, opening August 1, open to all), El Remate 2026-08-04 (temporary, at least six months), club site lists padel 2026-12-21; no dated proof of play after opening
+    verificationDate: "2026-12-21",
+  },
+  {
+    id: 584,
+    name: "Four Seasons Resort Puerto Rico",
+    address: "State Road 187, Km 4.2",
+    city: "Río Grande",
+    state: "PR",
+    zipCode: "00745",
+    phone: "(787) 809-8000",
+    website: "https://www.fourseasons.com/puertorico/",
+    reviewCount: 0,
+    description: "Four Seasons Resort Puerto Rico in Río Grande has two padel courts at its Racquet Centre, next to four tennis courts and two pickleball courts, with private lessons available. The resort has not published whether people who are not staying there can book padel, so call before you go.",
+    numberOfCourts: 2,
+    amenities: ["tennis courts", "pickleball courts"],
+    coordinates: { lat: 18.412613, lng: -65.819778 }, // Nominatim 2026-12-21
+    status: "open",
+    verified: true, // press.fourseasons.com/puertorico/hotel-facts (2 padel courts), fourseasons.com/puertorico (address, padel lessons), resort press items Nov 2026; checked 2026-12-21
+    verificationDate: "2026-12-21",
   },
 ];
 

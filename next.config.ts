@@ -266,6 +266,9 @@ const nextConfig: NextConfig = {
       { source: '/100', destination: '/get-started/glossary', permanent: true },
       // === Renames 2026-12-14 ===
       { source: '/courts/10by20-padel-wellington', destination: '/courts/padelco-wellington', permanent: true },
+      // === Removals 2026-12-21 ===
+      { source: '/courts/m-padel-minneapolis', destination: '/minnesota', permanent: true },
+      { source: '/minnesota/golden-valley', destination: '/minnesota', permanent: true },
     ];
   },
   async headers() {

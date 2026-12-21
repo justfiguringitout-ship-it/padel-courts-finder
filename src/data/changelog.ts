@@ -41,6 +41,46 @@ export interface ChangelogEntry {
 export const changelog: ChangelogEntry[] = [
   // ---------------------------------------------------------------- December 2026
   {
+    date: "2026-12-21",
+    type: "added",
+    title: "7 clubs added in five states and Puerto Rico",
+    note: "Open now: Spark Padel Club in Lilburn with four courts, one padel court at South Beach Racquet Club on Hilton Head Island, and two at Four Seasons Resort Puerto Rico. Coming soon: Ultra Club Midtown in Miami with 10 outdoor courts, The Seattle Padel Club with five indoor courts, padel at Rush Racquet & Social Club in Austin, and Studio Arenna Fort Worth in North Richland Hills.",
+    clubs: ["Spark Padel Club", "South Beach Racquet Club", "Four Seasons Resort Puerto Rico", "Ultra Club Midtown", "The Seattle Padel Club", "Rush Racquet & Social Club", "Studio Arenna Fort Worth"],
+    commit: "PENDING",
+  },
+  {
+    date: "2026-12-21",
+    type: "updated",
+    title: "4 clubs are now open",
+    note: "Unico Club Weston, Ace Padel Denver, Icon Padel Club in Aventura and The Arena Club in Chattanooga moved from coming soon to open. The Arena Club is for members and is in a soft opening until January 2, 2027.",
+    clubs: ["Unico Club Weston", "Ace Padel Denver", "Icon Padel Club", "The Arena Club"],
+    commit: "PENDING",
+  },
+  {
+    date: "2026-12-21",
+    type: "updated",
+    title: "New opening dates, prices and an address for 11 clubs",
+    note: "EVO Padel published its Las Vegas address and a June 2027 opening. Casa de Padel HTX, Mouratoglou Tennis Center Noblesville, PDL Sports & Social Club, Boise Padel Club and Open Play changed their opening plans. Proximo Goose Island and PadelCo Wellington published court prices, and Ace Padel Coconut Grove now sells limited daytime hours to non-members. PADELHUB is due to become Padel Haus Boston in summer 2027. We found no current opening date for Padel Haus Dallas.",
+    clubs: ["EVO Padel", "Casa de Padel HTX", "Mouratoglou Tennis Center Noblesville", "PDL Sports & Social Club", "Boise Padel Club", "Open Play Pickleball and Padel Club", "Proximo Padel Goose Island", "PadelCo Wellington", "Ace Padel Coconut Grove", "PADELHUB", "Padel Haus Dallas"],
+    commit: "PENDING",
+  },
+  {
+    date: "2026-12-21",
+    type: "updated",
+    title: "Padel World Play: booking link, hours and prices taken down",
+    note: "The Kissimmee club's Playtomic page is gone and we could not confirm that it is taking bookings, so its page now says to call first.",
+    clubs: ["Padel World Play"],
+    commit: "PENDING",
+  },
+  {
+    date: "2026-12-21",
+    type: "removed",
+    title: "M Padel Minneapolis removed",
+    note: "Mouratoglou no longer lists the planned Golden Valley club, and the club's page is gone. We will list it again if the project returns.",
+    clubs: ["M Padel Minneapolis"],
+    commit: "PENDING",
+  },
+  {
     date: "2026-12-19",
     type: "updated",
     title: "Oakland Padel now opens in January 2027",
