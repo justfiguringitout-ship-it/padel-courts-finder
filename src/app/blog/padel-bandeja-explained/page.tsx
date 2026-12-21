@@ -2,9 +2,9 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 const URL = "https://www.padelcourtsfinder.com/blog/padel-bandeja-explained";
-const TITLE = "Bandeja in Padel: What It Is and How to Hit It";
+const TITLE = "Bandeja in Padel: How to Hit It Step by Step (and Bandeja vs Víbora)";
 const DESC =
-  "A bandeja is padel's sliced overhead (Spanish for \"tray\") that answers a lob and keeps you at the net. How to hit it, mistakes, drills, and bandeja vs víbora.";
+  "A bandeja is padel's sliced overhead that answers a lob and keeps you at the net. Grip, contact point, where to aim, the five mistakes everyone makes, drills, and how it differs from the víbora and the smash.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -115,7 +115,7 @@ export default function BandejaExplainedPage() {
     "headline": TITLE,
     "description": DESC,
     "datePublished": "2026-07-04T00:00:00Z",
-    "dateModified": "2026-11-11T00:00:00Z",
+    "dateModified": "2026-12-21T00:00:00Z",
     "author": { "@type": "Organization", "name": "Padel Courts Finder", "url": "https://www.padelcourtsfinder.com" },
     "publisher": { "@type": "Organization", "name": "Padel Courts Finder", "logo": { "@type": "ImageObject", "url": "https://www.padelcourtsfinder.com/logo.png" } },
     "mainEntityOfPage": { "@type": "WebPage", "@id": URL },
@@ -152,7 +152,7 @@ export default function BandejaExplainedPage() {
           </h1>
           <p className="text-lg text-stone-400 mt-3">Padel&apos;s most common overhead, step by step, with drills and how it compares to the víbora and the smash</p>
           <div className="text-sm text-stone-500 mt-4">
-            <span>Updated November 11, 2026</span>
+            <span>Updated December 21, 2026</span>
             <span className="mx-2">&bull;</span>
             <span>10 min read</span>
           </div>

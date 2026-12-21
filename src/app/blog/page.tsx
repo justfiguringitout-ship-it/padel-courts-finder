@@ -595,7 +595,7 @@ const blogPosts: BlogPost[] = [
   },
   {
     slug: 'padel-bandeja-explained',
-    title: 'Bandeja in Padel: What It Is and How to Hit It',
+    title: 'Bandeja in Padel: How to Hit It Step by Step (and Bandeja vs Víbora)',
     category: 'how-to',
     excerpt: 'The sliced overhead that keeps you at the net: what it is, how to hit it step by step, drills, and how it differs from the víbora and smash.',
     date: '2026-07-04',
