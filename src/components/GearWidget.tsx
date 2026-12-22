@@ -47,7 +47,7 @@ export function GearWidget() {
       <div className="grain relative bg-court text-white rounded-3xl overflow-hidden">
         <div className="relative p-6 md:p-10 grid md:grid-cols-2 gap-8 items-center">
           {/* Quiz lead */}
-          <div>
+          <div className="min-w-0">
             <p className="font-mono text-sm text-turf mb-3">racket finder</p>
             <h3 className="font-display text-2xl md:text-3xl font-bold mb-3">
               What racket is best for you?
@@ -65,8 +65,8 @@ export function GearWidget() {
             </button>
           </div>
 
-          {/* Court-day picks */}
-          <div>
+          {/* Court-day picks: min-w-0 lets the tagline truncate instead of pushing the buttons off phones */}
+          <div className="min-w-0">
             <p className="text-sm text-white/50 mb-3">Or grab the court-day basics:</p>
             <div className="space-y-3">
               {products.map((p) => (
