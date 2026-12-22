@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { TrackedLink } from "@/components/TrackedLink";
 import { BuyButtons } from "@/components/gear/buy-buttons";
-import { amazonLink, GEAR_DISCLOSURE } from "@/lib/retailer-links";
+import { amazonLink, PADEL_USA, padelUsaHref, GEAR_DISCLOSURE } from "@/lib/retailer-links";
 
 export const metadata: Metadata = {
   title: "Best Padel Balls (2026): How to Choose + Our Picks",
@@ -46,7 +46,7 @@ export default function BestPadelBallsPage() {
         "name": "What are the best padel balls in 2026?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The HEAD Padel Pro S+ is the best padel ball for most players in 2026. It is the current version of the HEAD Pro S, the ball used at most US clubs, and HEAD says its new core holds pressure longer. The Dunlop Pro Padel is the main alternative. Both cost $12 to $15 for a 3-ball can; buy whichever your club stocks so your practice balls match match play."
+          "text": "The HEAD Padel Pro S+ is the best padel ball for most players in 2026. It is the current version of the HEAD Pro S, the ball used at most US clubs, and HEAD says its new core holds pressure longer. The Dunlop Pro Padel is the main alternative. On December 22, 2026 a can of the HEAD was $7.49 at Padel USA, and the Dunlop is about $12 on Amazon; buy whichever your club stocks so your practice balls match match play."
         }
       },
       {
@@ -84,7 +84,7 @@ export default function BestPadelBallsPage() {
           "image": "https://www.padelcourtsfinder.com/og/default.png",
           "name": "HEAD Padel Pro S+",
           "description": "The current version of HEAD's standard US club ball",
-          "offers": { "@type": "Offer", "price": "14.95", "priceCurrency": "USD", "url": "https://www.amazon.com/dp/B0DHWHX9SG?tag=padel02-20" }
+          "offers": { "@type": "Offer", "price": PADEL_USA.B0DHWHX9SG.priceValue, "priceCurrency": "USD", "url": padelUsaHref("B0DHWHX9SG") }
         }
       },
       {
@@ -220,7 +220,7 @@ export default function BestPadelBallsPage() {
               </div>
               <div className="flex items-start justify-between gap-4 mb-1 mt-2">
                 <h3 className="text-xl font-bold text-foreground">HEAD Padel Pro S+</h3>
-                <span className="bg-stone-900 text-white px-3 py-1.5 rounded-lg text-lg font-bold whitespace-nowrap">$14.95</span>
+                <span className="bg-stone-900 text-white px-3 py-1.5 rounded-lg text-lg font-bold whitespace-nowrap">{PADEL_USA.B0DHWHX9SG.price}</span>
               </div>
               <p className="text-sm italic text-stone-500 mb-4">Best for: Club players who want HEAD&apos;s current Pro S ball</p>
               <p className="text-stone-600 leading-[1.75] mb-5">
@@ -279,7 +279,7 @@ export default function BestPadelBallsPage() {
             <div className="space-y-4">
               <div className="bg-white border border-stone-200 rounded-lg p-5">
                 <h3 className="font-semibold text-foreground mb-2">What are the best padel balls in 2026?</h3>
-                <p className="text-stone-600 text-sm leading-relaxed">The HEAD Padel Pro S+ for most players. It is the current version of the Pro S that most US clubs stock, and HEAD says its new core holds pressure longer. The Dunlop Pro Padel is the main alternative. Both run $12 to $15 per can; match whatever your club uses so practice feels like match play.</p>
+                <p className="text-stone-600 text-sm leading-relaxed">The HEAD Padel Pro S+ for most players. It is the current version of the Pro S that most US clubs stock, and HEAD says its new core holds pressure longer. The Dunlop Pro Padel is the main alternative. On December 22, 2026 a can of the HEAD was $7.49 at Padel USA, and the Dunlop is about $12 on Amazon; match whatever your club uses so practice feels like match play.</p>
               </div>
               <div className="bg-white border border-stone-200 rounded-lg p-5">
                 <h3 className="font-semibold text-foreground mb-2">Are padel balls the same as tennis balls?</h3>

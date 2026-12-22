@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { TrackedLink } from "@/components/TrackedLink";
 import { BuyButtons } from "@/components/gear/buy-buttons";
-import { amazonLink, GEAR_DISCLOSURE } from "@/lib/retailer-links";
+import { amazonLink, PADEL_USA, padelUsaHref, GEAR_DISCLOSURE } from "@/lib/retailer-links";
 
 export const metadata: Metadata = {
   title: "The Best Padel Accessories Under $30 (2026)",
@@ -98,7 +98,7 @@ export default function PadelAccessoriesPage() {
           "image": "https://www.padelcourtsfinder.com/og/default.png",
           "name": "HEAD Padel Pro S+ Balls",
           "description": "Fresh pressurized padel balls for consistent bounce",
-          "offers": { "@type": "Offer", "price": "14.95", "priceCurrency": "USD", "url": "https://www.amazon.com/dp/B0DHWHX9SG?tag=padel02-20" }
+          "offers": { "@type": "Offer", "price": PADEL_USA.B0DHWHX9SG.priceValue, "priceCurrency": "USD", "url": padelUsaHref("B0DHWHX9SG") }
         }
       }
     ]
@@ -208,7 +208,7 @@ export default function PadelAccessoriesPage() {
             <div className="bg-white border border-stone-200 rounded-xl p-6 mt-6">
               <div className="flex items-start justify-between gap-4 mb-1">
                 <h3 className="text-lg font-bold text-foreground">HEAD Padel Pro S+ Balls</h3>
-                <span className="bg-stone-900 text-white px-3 py-1.5 rounded-lg font-bold whitespace-nowrap">$14.95</span>
+                <span className="bg-stone-900 text-white px-3 py-1.5 rounded-lg font-bold whitespace-nowrap">{PADEL_USA.B0DHWHX9SG.price}</span>
               </div>
               <p className="text-stone-600 text-sm leading-relaxed mb-4">
                 A widely used tournament-grade ball with a lively, consistent bounce. Grab a can for your bag and

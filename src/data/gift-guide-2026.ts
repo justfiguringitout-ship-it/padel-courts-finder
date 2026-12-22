@@ -13,8 +13,8 @@
  */
 import { amazonLink, headLink, padelUsaLink } from '@/lib/retailer-links';
 
-export const GIFT_GUIDE_CHECKED = '2026-12-01';
-export const GIFT_GUIDE_CHECKED_LABEL = 'December 1, 2026';
+export const GIFT_GUIDE_CHECKED = '2026-12-22';
+export const GIFT_GUIDE_CHECKED_LABEL = 'December 22, 2026';
 /** Club gift cards and experiences were last read on this date */
 export const CLUB_OFFERS_CHECKED_LABEL = 'November 11, 2026';
 
@@ -80,10 +80,9 @@ export const GIFT_SECTIONS: GiftSection[] = [
       {
         id: 'wilson-blade-v4',
         name: 'Wilson Blade V4',
-        store: 'Amazon',
-        href: amazonLink('B0GZJZT5FK'),
+        store: 'Padel USA',
+        href: pu('wilson-blade-v4-gr-padel-racket'),
         price: 279,
-        priceUnread: true,
         image: puImg('Wilson-Blade-V4-GR-FRM-2-Padel_Racket_PadelUSA_store_1.webp'),
         verdict: 'The safest serious racket to give when you are not sure how good they are.',
         body:
@@ -127,15 +126,14 @@ export const GIFT_SECTIONS: GiftSection[] = [
         name: 'Wilson Endure Pro V1 2026',
         store: 'Padel USA',
         href: pu('wilson-endure-pro-v1-2026-padel-racket'),
-        price: 269.25,
-        compareAt: 359,
+        price: 359,
         image: puImg('Wilson-Endure-Pro-V1-Padel_Racket_PadelUSA_store_1.webp'),
         verdict: 'A premium round racket for the patient player.',
         body:
           'Round rackets have the biggest, lowest sweet spot of any shape, so they suit players who win by keeping the ball in play. The Endure Pro pairs that shape with a control foam. It is the racket for the person who lobs well and rarely misses.',
         bestFor: 'Control players and defenders',
         skipIf: 'They live at the net and want to smash everything',
-        tags: both(269.25),
+        tags: both(359),
       },
     ],
   },
@@ -149,10 +147,9 @@ export const GIFT_SECTIONS: GiftSection[] = [
       {
         id: 'nox-genius-18k-alum-2027',
         name: 'NOX Genius 18K Alum 2027 by Agustín Tapia',
-        store: 'Amazon',
-        href: amazonLink('B0HHK69XZF'),
+        store: 'Padel USA',
+        href: pu('nox-genius-18k-alum-2027-by-agustin-tapia'),
         price: 450,
-        priceUnread: true,
         image: puImg('Nox_Genius_18K_Alum_2027_Padel_Racket_PadelUSA_store_1.webp'),
         verdict: 'Tapia’s brand-new 2027 racket, and the most wanted racket of the season.',
         body:
@@ -171,7 +168,7 @@ export const GIFT_SECTIONS: GiftSection[] = [
         image: puImg('Adidas-Metalbone_2026_Padel_Racket_PadelUSA_store_1_a5ad0e64-5bb5-4187-a185-09cac465e80b.webp'),
         verdict: 'The best-known power racket in padel, $136.50 off.',
         body:
-          'A head-heavy diamond with an adjustable weight system, so they can tune the balance to their game. It rewards a player who finishes points at the net with a smash. On December 1, 2026 Padel USA had it at $318.50, under its $455 list price.',
+          'A head-heavy diamond with an adjustable weight system, so they can tune the balance to their game. It rewards a player who finishes points at the net with a smash. On December 22, 2026 Padel USA had it at $318.50, under its $455 list price.',
         bestFor: 'Advanced attackers',
         skipIf: 'They are in their first year or two of playing',
         tags: both(318.5),
@@ -208,10 +205,9 @@ export const GIFT_SECTIONS: GiftSection[] = [
       {
         id: 'nox-ventus-hybrid-12k-2027',
         name: 'NOX Ventus Hybrid 12K XTREM 2027 by Edu Alonso',
-        store: 'Amazon',
-        href: amazonLink('B0HHK4YHQ5'),
+        store: 'Padel USA',
+        href: pu('nox-ventus-hybrid-12k-xtrem-2027-by-edu-alonso'),
         price: 415,
-        priceUnread: true,
         image: puImg('Nox_Ventus_Hybrid_12K_XTREM_2027_Padel_Racket_PadelUSA_store_1.webp'),
         verdict: 'A 2027 pro racket that is not a diamond.',
         body:
@@ -224,15 +220,14 @@ export const GIFT_SECTIONS: GiftSection[] = [
         name: 'Wilson Bela Pro V3',
         store: 'Padel USA',
         href: pu('wilson-bela-pro-v3-padel-racket'),
-        price: 299.25,
-        compareAt: 399,
+        price: 399,
         image: puImg('Wilson-Bela-Pro-V3-Padel_Racket_PadelUSA_store_1.webp'),
         verdict: 'Fernando Belasteguin’s line, and a racket we have reviewed in depth.',
         body:
           'A 24K carbon diamond for power players. Pair it with the matching Wilson Bela V3 bag further down this guide if you want the full set.',
         bestFor: 'Advanced players who like a powerful, stable racket',
         reviewHref: '/blog/wilson-bela-v3-review',
-        tags: both(299.25),
+        tags: both(399),
       },
     ],
   },
@@ -262,7 +257,7 @@ export const GIFT_SECTIONS: GiftSection[] = [
         id: 'lacoste-l-paletero',
         name: 'Lacoste L-Paletero',
         store: 'Padel USA',
-        href: pu('lacoste-l-paletero'),
+        // Sold out at Padel USA 2026-12-22; no other paid store found with this model
         price: 149.95,
         image: puImg('lacoste-l-paletero-40palacost-01-rear_cbd672b7-1835-4a27-a2af-6953f7805a72.webp'),
         verdict: 'The padel bag that looks right off the court too.',
@@ -275,7 +270,7 @@ export const GIFT_SECTIONS: GiftSection[] = [
         id: 'nox-luxury-open-series',
         name: 'NOX Luxury Open Series Backpack, Black/Brown',
         store: 'Padel USA',
-        // Sold out at Padel USA 2026-12-01; no other paid store found with this model
+        href: pu('nox-luxury-open-series-black-brown-backpack'),
         price: 105,
         image: puImg('Nox_Luxury_Open_Series_Backpack_Black_Brown_Padel_Bag_PadelUSA_store_1.webp'),
         verdict: 'A 60-liter backpack with leather-look trim.',
@@ -287,10 +282,9 @@ export const GIFT_SECTIONS: GiftSection[] = [
       {
         id: 'wilson-bela-v3-bag',
         name: 'Wilson Bela V3 Padel Racket Bag, Black/Red',
-        store: 'Amazon',
-        href: amazonLink('B0F3G5CFCR'),
+        store: 'Padel USA',
+        href: pu('wilson-bela-v3-padel-racket-bag-black-red'),
         price: 149,
-        priceUnread: true,
         image: puImg('Wilson_Bela_V3_Black_Red_Padel_Bag_PadelUSA_store_1.webp'),
         verdict: 'The bag that matches the Bela Pro V3 racket.',
         body: 'Wilson’s Bela racket bag in the same black and red as the racket. Give both together for the full set.',
@@ -426,6 +420,7 @@ export const GIFT_SECTIONS: GiftSection[] = [
         store: 'Amazon',
         href: amazonLink('B0CG2G7RQY'),
         price: 549.99,
+        priceUnread: true,
         image: '/images/gifts/theragun-pro-plus.webp',
         verdict: 'The top-end massage gun.',
         body: 'Therabody’s flagship percussion massager, with six recovery modes in one device. Sold and shipped by Amazon.',
@@ -438,8 +433,9 @@ export const GIFT_SECTIONS: GiftSection[] = [
         store: 'Amazon',
         href: amazonLink('B0G82HR62V'),
         price: 299,
+        priceUnread: true,
         image: '/images/gifts/hypervolt-3-pro.webp',
-        verdict: 'A heated massage gun with a carry case, for about half the Theragun’s price.',
+        verdict: 'A heated massage gun with a carry case.',
         body: 'Hyperice’s newest Hypervolt, with a heated head. The case makes it easy to keep in the padel bag.',
         bestFor: 'Players who want recovery at the club, not just at home',
         tags: both(299),
@@ -469,22 +465,22 @@ export const GIFT_SECTIONS: GiftSection[] = [
       {
         id: 'head-pro-s-can',
         name: 'HEAD Padel Pro S+ Balls, 3-ball can',
-        store: 'Amazon',
-        href: amazonLink('B0DHWHX9SG'),
-        price: 14.95,
-        priceLabel: '$14.95 a can',
+        store: 'Padel USA',
+        href: pu('head-padel-pro-s-balls'),
+        price: 7.49,
+        priceLabel: '$7.49 a can',
         image: puImg('Head_Pro_S_Padel_Balls_PadelUSA_store_1_15202316-24e1-4189-a256-5701361a8e4d.webp'),
         verdict: 'Fresh balls for the next game.',
         body:
-          'The ball most US clubs play, sold by the 3-ball can. Balls go flat within a few sessions, so a few cans in a stocking all get used.',
+          'The ball most US clubs play, sold by the 3-ball can. Balls go flat within a few sessions, so a few cans in a stocking all get used. Padel USA also has a 3-can pack for $19 and a box of 24 cans for $164.95.',
         bestFor: 'Anyone who brings the balls to their weekly game',
-        tags: both(14.95),
+        tags: both(7.49),
       },
       {
         id: 'siux-pro-overgrip-12',
         name: 'Siux Pro Perforated Overgrip, 12-pack',
         store: 'Padel USA',
-        href: pu('siux-pro-perforated-x12-padel-overgrip'),
+        // Sold out at Padel USA 2026-12-22; no other paid store found with this model
         price: 28.99,
         image: puImg('Siux-Pro_Perforated_2_2025_Padel_Overgrip_PadelUSA_store_1.webp'),
         verdict: 'Fresh grips for months.',

@@ -35,15 +35,15 @@ const money = (n: number) =>
 const FAQS = [
   {
     q: "What is the best padel gift for him?",
-    a: "For a regular player, the Wilson Rush Pro 5 padel shoes ($170, every size from 8.5 to 11.5 in stock) or the Babolat RH Pro Juan Lebrón tour bag ($123.75). For an advanced player who follows the pro tour, Agustín Tapia's NOX Genius 18K Alum 2027 or Arturo Coello's HEAD Coello Pro 2026 ($349.95).",
+    a: "For a regular player, the Wilson Rush Pro 5 padel shoes ($170, every size from 8.5 to 11.5 in stock) or the Babolat RH Pro Juan Lebrón tour bag ($123.75). For an advanced player who follows the pro tour, Agustín Tapia's NOX Genius 18K Alum 2027 ($450) or Arturo Coello's HEAD Coello Pro 2026 ($349.95).",
   },
   {
     q: "What is the best padel gift for her?",
-    a: "The Wilson Intrigue Tour women's padel shoes ($170, three colorways, nearly every size in stock), the Lacoste L-Paletero bag ($149.95), or the Wilson Blade V4 racket, a forgiving teardrop that suits most club players.",
+    a: "The Wilson Intrigue Tour women's padel shoes ($170, three colorways, nearly every size in stock), the HEAD Motion Pro 1.5 women's padel shoes ($129), or the Wilson Blade V4 racket ($279), a forgiving teardrop that suits most club players.",
   },
   {
     q: "Should I gift a padel racket if I don't know their level?",
-    a: "Yes, if you stay with teardrop or round rackets. The Wilson Blade V4, Bullpadel Neuron 02 2026 ($254) and HEAD Speed Pro ($249.95) suit the widest range of club players. Avoid diamond-shaped pro rackets unless you know they already play one. If you are unsure, a Padel USA e-gift card ($50 to $1,000) lets them choose.",
+    a: "Yes, if you stay with teardrop or round rackets. The Wilson Blade V4 ($279), Bullpadel Neuron 02 2026 ($254) and HEAD Speed Pro ($249.95) suit the widest range of club players. Avoid diamond-shaped pro rackets unless you know they already play one. If you are unsure, a Padel USA e-gift card ($50 to $1,000) lets them choose.",
   },
   {
     q: "What do you get a padel player who has everything?",

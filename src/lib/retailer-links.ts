@@ -142,28 +142,31 @@ export interface PadelUsaProduct {
  * edition, the page reviews the 2023 one Amazon sells). Rechecked 2026-11-03:
  * the Optix V1 is still sold out, and Padel USA's NOX AT10 and Bullpadel
  * Neuron rackets are newer or different editions from the ones reviewed.
- * Removed 2026-11-24: HEAD Padel Pro S+ balls (B0DHWHX9SG), sold out at
- * Padel USA in every size (one can, 3-can pack, box of 24). Amazon has the
- * 3-ball can in stock at $14.95.
+ * Removed 2026-11-24, back 2026-12-22: HEAD Padel Pro S+ balls (B0DHWHX9SG).
+ * Padel USA has every size in stock again (one can $7.49, 3-can pack $19, box
+ * of 24 $164.95). If they sell out again, delete the entry and put the $14.95
+ * Amazon price back on the pages that read PADEL_USA.B0DHWHX9SG.
  * Removed 2026-12-01: Wilson Pro Overgrip 12-pack (B002GUEXTQ), sold out at
- * Padel USA. Amazon has it in stock at $26.99.
+ * Padel USA. Amazon has it in stock at $26.99. Still sold out 2026-12-22.
  */
 export const PADEL_USA: Record<string, PadelUsaProduct> = {
   // Wilson Bela Pro V3: same racket, same $399, Amazon down to 1 left
-  B0F2WMRTYB: { url: 'https://padelusa.com/products/wilson-bela-pro-v3-padel-racket', storeName: 'Wilson Bela Pro V3 Padel Racket', price: '$399.00', priceValue: '399.00', checked: '2026-10-15' },
+  B0F2WMRTYB: { url: 'https://padelusa.com/products/wilson-bela-pro-v3-padel-racket', storeName: 'Wilson Bela Pro V3 Padel Racket', price: '$399.00', priceValue: '399.00', checked: '2026-12-22' },
   // HEAD Extreme Pro 2025: same racket, same $299.95
-  B0FNRQ839K: { url: 'https://padelusa.com/products/head-extreme-pro-2025-padel-racket', storeName: 'Head Extreme Pro 2025', price: '$299.95', priceValue: '299.95', checked: '2026-10-15' },
+  B0FNRQ839K: { url: 'https://padelusa.com/products/head-extreme-pro-2025-padel-racket', storeName: 'Head Extreme Pro 2025', price: '$299.95', priceValue: '299.95', checked: '2026-12-22' },
   // Wilson Rush Pro 5 men's (Black/Red), sizes 8.5 to 11.5, same $170
-  B0GVKRS59Q: { url: 'https://padelusa.com/products/wilson-rush-pro-5-men-padel-shoes-2026-black-rd', storeName: 'Wilson Rush Pro 5 Men Padel Shoes 2026', price: '$170.00', priceValue: '170.00', checked: '2026-10-15' },
-  // Adidas Metalbone 3.4: same racket, $326.75 at Padel USA, cheaper on Amazon
-  B0DMCZWNPV: { url: 'https://padelusa.com/products/adidas-metalbone-3-4-padel-racket', storeName: 'Adidas Metalbone 3.4', price: '$326.75', priceValue: '326.75', checked: '2026-10-15' },
+  B0GVKRS59Q: { url: 'https://padelusa.com/products/wilson-rush-pro-5-men-padel-shoes-2026-black-rd', storeName: 'Wilson Rush Pro 5 Men Padel Shoes 2026', price: '$170.00', priceValue: '170.00', checked: '2026-12-22' },
+  // Adidas Metalbone 3.4: same racket, $304 at Padel USA, cheaper on Amazon
+  B0DMCZWNPV: { url: 'https://padelusa.com/products/adidas-metalbone-3-4-padel-racket', storeName: 'Adidas Metalbone 3.4', price: '$304.00', priceValue: '304.00', checked: '2026-12-22' },
   // Babolat Technical Viper: Padel USA sells the newer 3.0, not the reviewed racket
-  B0DPH3GZGN: { url: 'https://padelusa.com/products/babolat-technical-viper-3-0-padel-racket', storeName: 'Babolat Technical Viper 3.0', price: '$234.00', priceValue: '234.00', checked: '2026-11-03', otherModel: true, label: 'Newer 3.0 at Padel USA', alsoLabel: 'newer 3.0 at Padel USA' },
+  B0DPH3GZGN: { url: 'https://padelusa.com/products/babolat-technical-viper-3-0-padel-racket', storeName: 'Babolat Technical Viper 3.0', price: '$234.00', priceValue: '234.00', checked: '2026-12-22', otherModel: true, label: 'Newer 3.0 at Padel USA', alsoLabel: 'newer 3.0 at Padel USA' },
   // Wilson Hurakn Lite men's (white colorways), same $110; Amazon.com ships it
-  B0FC8SDHK5: { url: 'https://padelusa.com/products/wilson-hurakn-lite-mens-padel-shoes', storeName: "Wilson Hurakn Lite Men's Padel Shoes", price: '$110.00', priceValue: '110.00', checked: '2026-10-15' },
+  B0FC8SDHK5: { url: 'https://padelusa.com/products/wilson-hurakn-lite-mens-padel-shoes', storeName: "Wilson Hurakn Lite Men's Padel Shoes", price: '$110.00', priceValue: '110.00', checked: '2026-12-22' },
+  // HEAD Padel Pro S+ balls: $7.49 a can at Padel USA vs $14.95 on Amazon
+  B0DHWHX9SG: { url: 'https://padelusa.com/products/head-padel-pro-s-balls', storeName: 'Head Padel Pro S+ Balls', price: '$7.49', priceValue: '7.49', checked: '2026-12-22' },
   // Babolat Court Lite backpack (black, also blue and multicolor), $64.95 in
   // stock at Padel USA vs $74.00 on Amazon from a third-party seller
-  B0F2YBVGMG: { url: 'https://padelusa.com/products/babolat-court-backpack-lite-black-2025-padel-bag', storeName: 'Babolat COURT Backpack LITE', price: '$64.95', priceValue: '64.95', checked: '2026-11-03' },
+  B0F2YBVGMG: { url: 'https://padelusa.com/products/babolat-court-backpack-lite-black-2025-padel-bag', storeName: 'Babolat COURT Backpack LITE', price: '$64.95', priceValue: '64.95', checked: '2026-12-22' },
 };
 
 /** The Padel USA entry for an Amazon link or ASIN, if we link one */
@@ -243,7 +246,7 @@ export interface HeadProduct {
  * - HEAD Padel Pro S+ balls (B0DHWHX9SG): HEAD's single-can page has no price
  *   and no Add to Bag (the 24-can box shows $164.95 but no Add to Bag either).
  *   Rechecked 2026-11-24: still no Add to Bag on the 24-can box, so Amazon
- *   stays the only store while Padel USA is sold out.
+ *   stays the second store next to Padel USA.
  * - HEAD Sprint Pro 4.0 Women (B0G3RVSK4J): HEAD lists one colorway (Light
  *   Blue/Dark Blue, $109), out of stock in every size.
  * - HEAD Extreme Evo (B0CGRV795T): not sold on HEAD's US store.
@@ -252,11 +255,11 @@ export interface HeadProduct {
  *   does not sell it; Amazon had it at $89, 2 left, from a third-party seller.
  */
 export const HEAD: Record<string, HeadProduct> = {
-  // HEAD Tour Racquet Bag M: $99 at both. On 2026-11-10 HEAD had blue (the
-  // Amazon colorway), sage and pink in stock at $99; its page opens on black,
-  // which is out of stock ($89), as are white, green, orange and purple.
+  // HEAD Tour Racquet Bag M: $99 at both. On 2026-12-22 HEAD had blue (the
+  // Amazon colorway), sage and purple in stock at $99; its page opens on black,
+  // which is out of stock ($89), as are white, green, orange and pink.
   // Amazon has it from a third-party seller
-  B0G8RX2824: { url: 'https://www.head.com/en_US/product/tour-racquet-bag-m-bk-260226-cp', storeName: 'HEAD Tour Racquet Tennis Bag M', price: '$99.00', priceValue: '99.00', checked: '2026-11-10', primary: true, clickref: 'tour-racquet-bag-m' },
+  B0G8RX2824: { url: 'https://www.head.com/en_US/product/tour-racquet-bag-m-bk-260226-cp', storeName: 'HEAD Tour Racquet Tennis Bag M', price: '$99.00', priceValue: '99.00', checked: '2026-12-22', primary: true, clickref: 'tour-racquet-bag-m' },
 };
 
 /** The HEAD entry for an Amazon link or ASIN, if we link one */

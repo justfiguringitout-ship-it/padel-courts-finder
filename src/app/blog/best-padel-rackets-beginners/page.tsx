@@ -7,7 +7,7 @@ import type { GearRacket } from '@/components/gear/types';
 import { StickyPickBar } from '@/components/sticky-pick-bar';
 import { HeroVideo } from '@/components/hero-video';
 import { StoreTextLink } from "@/components/gear/buy-buttons";
-import { amazonLink, GEAR_DISCLOSURE } from "@/lib/retailer-links";
+import { amazonLink, PADEL_USA, GEAR_DISCLOSURE } from "@/lib/retailer-links";
 
 export const metadata: Metadata = {
   title: 'Best Padel Rackets for Beginners (2026) — Top 5 Picks',
@@ -739,7 +739,7 @@ export default function BeginnerRacketsPage() {
                   <h3 className="font-semibold text-foreground mb-1">Padel Balls</h3>
                   <p className="text-stone-600 text-sm leading-relaxed mb-3">Padel balls look like tennis balls but have slightly less pressure. Most clubs provide them, but having your own is handy for practice.</p>
                   <div className="flex flex-col gap-1.5">
-                    <StoreTextLink href={amazonLink("B0DHWHX9SG")} productName="HEAD Padel Pro S+" className="text-padel-green hover:underline text-sm">HEAD Padel Pro S+ — $14.95</StoreTextLink>
+                    <StoreTextLink href={amazonLink("B0DHWHX9SG")} productName="HEAD Padel Pro S+" className="text-padel-green hover:underline text-sm">HEAD Padel Pro S+ — {PADEL_USA.B0DHWHX9SG.price}</StoreTextLink>
                     <TrackedLink href="https://www.amazon.com/dp/B07SBHNKJF?tag=padel02-20" type="affiliate" productName="Dunlop Pro Padel" target="_blank" rel="noopener noreferrer" className="text-padel-green hover:underline text-sm">Dunlop Pro Padel — $11.94</TrackedLink>
                   </div>
                 </div>

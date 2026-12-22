@@ -57,7 +57,7 @@ export default function FathersDay2026GiftGuidePage() {
         "name": "What's a good padel gift for a beginner?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "A round-shape beginner racket like the Babolat Contact ($90) plus a can of HEAD Padel Pro S+ balls ($15) and a Wilson Pro Overgrip 12-pack ($27) — total around $130. This covers everything he needs for his first session on court."
+          "text": "A round-shape beginner racket like the Babolat Contact ($90) plus a can of HEAD Padel Pro S+ balls ($7.49) and a Wilson Pro Overgrip 12-pack ($27) — total around $124. This covers everything he needs for his first session on court."
         }
       },
       {
@@ -101,9 +101,9 @@ export default function FathersDay2026GiftGuidePage() {
           "description": "The current version of the HEAD Pro S, the most popular padel ball in the US.",
           "offers": {
             "@type": "Offer",
-            "price": "14.95",
+            "price": PADEL_USA.B0DHWHX9SG.priceValue,
             "priceCurrency": "USD",
-            "url": "https://www.amazon.com/dp/B0DHWHX9SG?tag=padel02-20"
+            "url": padelUsaHref("B0DHWHX9SG")
           }
         }
       },
@@ -357,7 +357,7 @@ export default function FathersDay2026GiftGuidePage() {
                 </div>
                 <div className="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-2">
                   <span className="text-sm font-semibold text-stone-700">Best Starter Set:</span>
-                  <span className="text-sm"><a href="#starter-set" className="text-padel-green hover:underline font-medium">Babolat Contact + balls + overgrip</a> <span className="text-stone-500">&mdash; ~$132 total</span></span>
+                  <span className="text-sm"><a href="#starter-set" className="text-padel-green hover:underline font-medium">Babolat Contact + balls + overgrip</a> <span className="text-stone-500">&mdash; ~$124 total</span></span>
                 </div>
                 <div className="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-2">
                   <span className="text-sm font-semibold text-stone-700">Best Under $60:</span>
@@ -386,7 +386,7 @@ export default function FathersDay2026GiftGuidePage() {
                 <div className="bg-white border border-stone-200 rounded-xl p-5">
                   <div className="flex items-start justify-between gap-3 mb-2">
                     <h3 className="font-bold text-foreground text-base">HEAD Padel Pro S+ Balls</h3>
-                    <span className="bg-stone-900 text-white px-2.5 py-1 rounded-lg text-sm font-bold whitespace-nowrap">$14.95</span>
+                    <span className="bg-stone-900 text-white px-2.5 py-1 rounded-lg text-sm font-bold whitespace-nowrap">{PADEL_USA.B0DHWHX9SG.price}</span>
                   </div>
                   <p className="text-stone-600 text-sm leading-relaxed mb-3">
                     Every padel player goes through balls. He&apos;ll always need more. The HEAD Pro S+ is the current version of the Pro S, the most popular padel ball in the US.
@@ -488,7 +488,7 @@ export default function FathersDay2026GiftGuidePage() {
                 </div>
                 <div className="flex justify-between items-baseline">
                   <span className="text-stone-700 text-sm">+ HEAD Padel Pro S+ Balls</span>
-                  <span className="text-stone-500 text-sm">$14.95</span>
+                  <span className="text-stone-500 text-sm">{PADEL_USA.B0DHWHX9SG.price}</span>
                 </div>
                 <div className="flex justify-between items-baseline">
                   <span className="text-stone-700 text-sm">+ Wilson Pro Overgrip 12-pack</span>
@@ -497,7 +497,7 @@ export default function FathersDay2026GiftGuidePage() {
                 <div className="border-t border-padel-green/20 pt-2 mt-2">
                   <div className="flex justify-between items-baseline">
                     <span className="text-foreground font-bold text-sm">Total</span>
-                    <span className="text-foreground font-bold">~$132</span>
+                    <span className="text-foreground font-bold">~$124</span>
                   </div>
                 </div>
               </div>

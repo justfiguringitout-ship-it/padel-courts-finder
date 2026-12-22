@@ -24,7 +24,7 @@ Under the FIP rules a padel racket is solid and perforated with no strings, and 
 
 Padel balls look like tennis balls, but they are slightly smaller and have lower internal pressure, which gives them a lower, slower bounce off the glass. Tennis balls bounce too high off the walls and make rallies play wrong, so do not use them. The FIP rules set a padel ball's diameter between 6.35 and 6.77 cm, and competitions use FIP-approved balls.
 
-Our [padel ball guide](/blog/best-padel-balls) recommends two. The [HEAD Padel Pro S+](https://www.amazon.com/dp/B0DHWHX9SG?tag=padel02-20) is HEAD's current version of the Pro S, the ball most US clubs stock, at $14.95 for a 3-ball can on Amazon when we checked on November 24, 2026. The [Dunlop Pro Padel](https://www.amazon.com/dp/B07SBHNKJF?tag=padel02-20) at $11.94 is the alternative, with a slightly different feel that some players prefer. Buy whichever ball your club uses so your practice sessions feel like your matches.
+Our [padel ball guide](/blog/best-padel-balls) recommends two. The [HEAD Padel Pro S+](https://www.amazon.com/dp/B0DHWHX9SG?tag=padel02-20) is HEAD's current version of the Pro S, the ball most US clubs stock, at $7.49 a can at Padel USA when we checked on December 22, 2026. The [Dunlop Pro Padel](https://www.amazon.com/dp/B07SBHNKJF?tag=padel02-20) at $11.94 is the alternative, with a slightly different feel that some players prefer. Buy whichever ball your club uses so your practice sessions feel like your matches.
 
 Pressurized balls start losing bounce once the can is opened, whether you play with them or not, and typical club guidance is to replace them after a few sessions of regular play. A ball you can squash with one hand, that sounds dull off the racket or that bounces clearly lower than a fresh one is done. Unopened cans keep their pressure far longer, so a multi-pack is the cheaper way to buy if you play every week.
 
@@ -100,9 +100,9 @@ These totals use the prices in our gear guides, checked in October and November 
 |------|-------------------|-------|
 | Racket | A club rental while you learn | Varies by club |
 | Court shoes | HEAD Sprint Pro 4.0 | $89 |
-| Balls | One can of HEAD Padel Pro S+ or Dunlop Pro Padel, if the club does not supply them | $11.94 to $14.95 |
+| Balls | One can of HEAD Padel Pro S+ or Dunlop Pro Padel, if the club does not supply them | $7.49 to $11.94 |
 | Clothes | What you already own | $0 |
-| **Total** | | **About $101 to $104, plus racket rental** |
+| **Total** | | **About $96 to $101, plus racket rental** |
 
 ### Your own kit
 
@@ -110,10 +110,10 @@ These totals use the prices in our gear guides, checked in October and November 
 |------|-------------------|-------|
 | Racket | A round racket from our beginner guide | $89.95 to $149 |
 | Court shoes | HEAD Sprint Pro 4.0 up to Wilson Rush Pro 5 | $89 to $170 |
-| Balls | One can | $11.94 to $14.95 |
+| Balls | One can | $7.49 to $11.94 |
 | Overgrips | Wilson Pro 12-pack | $26.99 |
 | Bag | Babolat Court Lite backpack or HEAD Tour Racquet Bag M | $64.95 to $99 |
-| **Total** | | **About $283 to $460** |
+| **Total** | | **About $278 to $457** |
 
 ### Upgrading as a regular player
 
@@ -123,8 +123,8 @@ These totals use the prices in our gear guides, checked in October and November 
 | Court shoes | HEAD Sprint Pro 4.0 up to Wilson Rush Pro 5 | $89 to $170 |
 | Bag | HEAD Tour Racquet Bag M | $99 |
 | Overgrips | Wilson Pro 12-pack | $26.99 |
-| Balls | One can | $11.94 to $14.95 |
-| **Total** | | **About $436 to $710** |
+| Balls | One can | $7.49 to $11.94 |
+| **Total** | | **About $431 to $707** |
 
 After the first purchases, balls and overgrips are the running costs. A racket, a pair of court shoes and fresh balls are all you really need, and the rest is optional.
 

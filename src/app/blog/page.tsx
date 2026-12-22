@@ -428,7 +428,7 @@ const blogPosts: BlogPost[] = [
     readTime: '5 min read',
     imageAlt: 'Best padel balls 2026',
     courtSlug: '',
-    priceRange: '$12–$15'
+    priceRange: '$7–$12'
   },
   {
     slug: 'best-padel-bags',
